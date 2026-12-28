@@ -16,10 +16,10 @@ T = {
   titel="Mitmachen bei den Craftkai-Events 2027", beschr="Craftkai sucht Leute, die mit den Händen arbeiten, für die Events im Mai, Oktober und November 2027 in Berlin und Hamburg. Stell Dich kurz vor.",
   sprung="Direkt zur Vorstellung", club="Gemeinschaft der Handwerker", sprwahl="Sprache", menue="Craftkai", start="Zur Startseite von Craftkai",
   nav=[("Start","/"),("Artikel","/articles"),("Workshops","/workshops"),("Produkte","/products"),("Dienste","/services")],
-  leisteB="Events 2027", leiste="Handwerk und Kunst in Berlin & Hamburg",
+  leisteB="Events 2027", leiste="Handwerk aus Japan und Europa in Berlin & Hamburg", hajime="So beginnt man in Japan, wenn man sich vorstellt: hajimemashite.",
   h1="Wir suchen Leute, die mit den Händen arbeiten.",
-  wort=["2027 machen wir wieder Events, auf denen Handwerk und Kunst gezeigt, verkauft und ausprobiert werden. Beim ersten, im Oktober 2026 in Berlin, waren 26 Aussteller dabei und rund 3.500 Leute kamen vorbei.",
-        "Wir möchten eine gute Mischung zusammenbringen, damit sich der Tag für alle lohnt: für Dich, für Deine Nachbarn am Stand nebenan und für die Besucher. Eine Mappe oder eine eigene Website brauchst Du nicht. Erzähl uns einfach, wer Du bist und was Du machst."],
+  wort=["2027 machen wir wieder Events, auf denen Handwerk und Kunst aus Japan und Europa gezeigt, verkauft und ausprobiert werden. Beim ersten, im Oktober 2026 in Berlin, waren 26 Aussteller dabei und rund 3.500 Leute kamen vorbei. Sieben Handwerker reisten dafür aus Japan an.",
+        "Das <span lang=\"ja\">会</span> in Craftkai liest man kai, es steht für Zusammenkommen. Wir möchten eine gute Mischung zusammenbringen, damit sich der Tag für alle lohnt: für Dich, für Deine Nachbarn am Stand nebenan und für die Besucher. Eine Mappe oder eine eigene Website brauchst Du nicht. Erzähl uns einfach, wer Du bist und was Du machst."],
   orte=[("Mai","Berlin, Schwerpunkt Holz"),("Oktober und November","Berlin und Hamburg")],
   satz="""<p class="gruss">Hallo Craftkai,</p>
 <p>ich heiße {vorname} {nachname}<br> und mache {handwerk}.</p>
@@ -47,10 +47,10 @@ T = {
   titel="Take part in the Craftkai events 2027", beschr="Craftkai is looking for people who work with their hands for its events in Berlin and Hamburg in May, October and November 2027. Introduce yourself in a few lines.",
   sprung="Skip to the introduction", club="Community of makers", sprwahl="Language", menue="Craftkai", start="Go to the Craftkai homepage",
   nav=[("Home","/"),("Articles","/articles"),("Workshops","/workshops"),("Products","/products"),("Services","/services")],
-  leisteB="Events 2027", leiste="Craft and art in Berlin & Hamburg",
+  leisteB="Events 2027", leiste="Craft from Japan and Europe in Berlin & Hamburg", hajime="How you begin in Japan when you introduce yourself: hajimemashite.",
   h1="We are looking for people who work with their hands.",
-  wort=["In 2027 we are holding more events where craft and art are shown, sold and tried out. At the first one, in Berlin in October 2026, there were 26 exhibitors and around 3,500 people came by.",
-        "We want to bring together a good mix, so that the day is worthwhile for everyone: for you, for your neighbours at the next stand and for the visitors. You do not need a portfolio or your own website. Just tell us who you are and what you make."],
+  wort=["In 2027 we are holding more events where craft and art from Japan and Europe are shown, sold and tried out. At the first one, in Berlin in October 2026, there were 26 exhibitors and around 3,500 people came by. Seven makers travelled from Japan for it.",
+        "The <span lang=\"ja\">会</span> in Craftkai is read kai and stands for coming together. We want to bring together a good mix, so that the day is worthwhile for everyone: for you, for your neighbours at the next stand and for the visitors. You do not need a portfolio or your own website. Just tell us who you are and what you make."],
   orte=[("May","Berlin, with a focus on wood"),("October and November","Berlin and Hamburg")],
   satz="""<p class="gruss">Hello Craftkai,</p>
 <p>my name is {vorname} {nachname}<br> and I make {handwerk}.</p>
@@ -188,8 +188,9 @@ for l, t in T.items():
     abs_ = lambda xs: "".join(f"<p>{x}</p>" for x in xs)
     inhalt = f'''<div class="leiste"><b>{t["leisteB"]}</b><span>{html.escape(t["leiste"])}</span></div>
 <main>
-<section class="ein"><h1>{t["h1"]}</h1><div class="wort">{abs_(t["wort"])}</div><dl class="orte">{"".join(f"<div><dt>{m}</dt><dd>{o}</dd></div>" for m, o in t["orte"])}</dl></section>
+<section class="ein"><h1>{t["h1"]}</h1><p class="senkrecht" lang="ja">手でつくる人を、<br>探しています。</p><div class="wort">{abs_(t["wort"])}</div><dl class="orte">{"".join(f"<div><dt>{m}</dt><dd>{o}</dd></div>" for m, o in t["orte"])}</dl></section>
 <section class="blatt" id="vorstellen" aria-label="{t["senden"]}">
+<div class="gruss-ja" id="gruss"><small>{t["hajime"]}</small><b lang="ja">はじめまして</b></div>
 <form id="f" novalidate data-ziel="{html.escape(a.ziel or "")}">
 <div class="satz">{satz}</div>
 <div class="falle" aria-hidden="true"><input id="firma2" name="firma2" type="text" tabindex="-1" autocomplete="off"></div>

@@ -46,9 +46,10 @@
 
   function danke(vorname) {
     var h = el("h2", T.dankeH.replace("{n}", vorname)), b = el("button", T.nochmal, "knopf zart"); b.type = "button";
-    b.onclick = function () { f.reset(); f.hidden = false; erg.hidden = true; start = Date.now(); $("vorname").focus(); };
-    erg.replaceChildren(h, el("p", T.dankeT), b);
-    f.hidden = true; zeige();
+    b.onclick = function () { f.reset(); f.hidden = $("gruss").hidden = false; erg.hidden = true; start = Date.now(); $("vorname").focus(); };
+    var ja = el("p", "ありがとうございます。"); ja.lang = "ja";
+    erg.replaceChildren(h, ja, el("p", T.dankeT), b);
+    f.hidden = $("gruss").hidden = true; zeige();
   }
   function vorschau() {
     var pre = el("pre", "An: " + AN + "\nBetreff: " + betreff() + "\n\n" + zeilen());
