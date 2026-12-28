@@ -99,12 +99,9 @@ form:not([hidden])+.ergebnis{margin-top:34px}
 .text h1{font-size:clamp(32px,3.6vw,44px);line-height:1.15;margin-bottom:8px;hyphens:auto}.text h2{font-size:20px;font-weight:600;line-height:1.5;margin:32px 0 6px}
 .text p,.text ul{margin:0 0 12px;max-width:72ch;color:var(--grau)}.text ul{padding-left:20px}.text li{margin-bottom:6px}
 
-/* Japanisch, senkrecht gesetzt */
+/* Japanische Zeichen im Text */
 [lang=ja]:not(html,.sprache a){font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:400}
 .ein,.blatt{position:relative}
-.senkrecht{position:absolute;top:clamp(32px,4.2vw,56px);right:var(--rand);writing-mode:vertical-rl;font-size:clamp(18px,1.7vw,22px);line-height:1.75;letter-spacing:.14em;max-width:none}
-.gruss-ja{position:absolute;top:clamp(28px,3.6vw,50px);right:clamp(18px,4.4vw,64px)}
-.gruss-ja b{display:block;writing-mode:vertical-rl;font-size:clamp(34px,3.9vw,54px);line-height:1.25;letter-spacing:.06em;color:var(--ton)}
 .wort [lang=ja]{color:#8a5631;font-size:1.1em}
 .ergebnis p[lang=ja]{font-size:22px;letter-spacing:.08em;color:#8a5631}
 
@@ -118,6 +115,7 @@ html:lang(ja){--serif:"Fraunces","JP Serif voll","Hiragino Mincho ProN","Yu Minc
 :lang(ja) .satz{font-size:clamp(19px,1.8vw,24px);line-height:1.6}
 :lang(ja) .satz input[type]:not([type=checkbox]){font-style:normal}
 :lang(ja) .fehltext{font-weight:400}
+:lang(ja) .leiste span{word-break:keep-all;overflow-wrap:anywhere}
 :lang(ja) .ergebnis h2{font-size:clamp(24px,3vw,36px);line-height:1.4;word-break:keep-all;overflow-wrap:anywhere}
 :lang(ja) .logo small,:lang(ja) .menue a,:lang(ja) .fuss a{letter-spacing:.16em}
 :lang(ja) .leiste b{letter-spacing:.12em}:lang(ja) .leiste span{font-style:normal;font-size:14.5px}
@@ -126,9 +124,7 @@ html:lang(ja){--serif:"Fraunces","JP Serif voll","Hiragino Mincho ProN","Yu Minc
 @media(max-width:860px){
  .ein,.rest,.ab{grid-template-columns:minmax(0,1fr)}
  .ein{row-gap:22px}.ein h1{margin:0}
- .senkrecht{position:static;writing-mode:horizontal-tb;font-size:16px;line-height:1.5;letter-spacing:.08em;grid-row:2;margin-top:-10px}.senkrecht br{display:none}
- .orte{display:grid;grid-template-columns:1fr 1.7fr;gap:18px}
- .gruss-ja{position:static;margin-bottom:14px}.gruss-ja b{writing-mode:horizontal-tb;font-size:24px;line-height:1.3}
+ .orte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 }
 
 /* Smartphone: Sätze laufen als Zeilen, Lücken füllen den Rest der Breite */
@@ -141,8 +137,9 @@ html:lang(ja){--serif:"Fraunces","JP Serif voll","Hiragino Mincho ProN","Yu Minc
  .ein{padding-block:26px 28px;row-gap:18px}
  .ein h1{font-size:clamp(28px,8.3vw,34px)}
  .ein .wort{font-size:15.5px;line-height:1.58;gap:10px}
- .zumformular{display:block!important;text-align:center;text-decoration:none;min-height:46px;padding:11px 20px;grid-row:3}
- .orte div{padding:9px 0 0}.orte dt{font-size:18px}.orte dd{font-size:14px;line-height:1.45}
+ .zumformular{display:block!important;text-align:center;text-decoration:none;min-height:46px;padding:11px 20px;grid-row:2}
+ .orte{display:block}.orte div{display:grid;grid-template-columns:158px minmax(0,1fr);gap:0 12px;align-items:baseline;padding:8px 0}.orte dt{font-size:17px}.orte dd{margin:0;font-size:14.5px;line-height:1.45}
+ .leiste span{text-wrap:balance}
  .blatt{margin-left:0;padding:24px var(--rand) 28px}
  .satz{font-size:20px;line-height:1.4}
  .satz p{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 9px;margin-bottom:10px}
@@ -163,8 +160,8 @@ html:lang(ja){--serif:"Fraunces","JP Serif voll","Hiragino Mincho ProN","Yu Minc
  :lang(ja) .ein .wort,:lang(ja) .rest p{font-size:15px;line-height:1.85}
  :lang(ja) .ein h1{font-size:clamp(26px,7.6vw,31px)}
  :lang(ja) .satz{font-size:18px}
+ :lang(ja) .orte div{grid-template-columns:100px minmax(0,1fr)}
  :lang(ja) .ergebnis h2{font-size:24px}
- :lang(ja) .zumformular{grid-row:2}
  :lang(ja) .satz .w-vorname,:lang(ja) .satz .w-nachname{flex-basis:96px}
  :lang(ja) .leiste span{font-size:13px}
 }

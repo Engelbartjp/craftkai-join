@@ -27,7 +27,7 @@ try:
     m = mails(); ok("genau eine Mail an support@craftkai.com", len(m) == 1 and m[0]["to"] == "support@craftkai.com")
     ok("Betreff stimmt", m[0]["subject"] == "Workshop Producer Interessent: Änne Müller-Şahin"); ok("Antwort geht an die Person", m[0]["replyTo"] == "aenne@example.org")
     ok("alle Angaben in der Mail", all(x in m[0]["body"] for x in ["Vorname: Änne", "Nachname: Müller-Şahin", "Telefon: +49 (30) 1234-56", "Möchte: Ausstellen, Verkaufen", "Event Mai 2027, Studio Berlin", "Raku & <b>Holz</b>", "@aenne"]))
-    ok("Danke mit Namen, Formular weg", "Danke, Änne!" in p.inner_text("#ergebnis") and "ありがとうございます" in p.inner_text("#ergebnis") and not p.locator("#gruss").is_visible() and not p.locator("#f").is_visible()); print("---\n" + m[0]["body"] + "\n---")
+    ok("Danke mit Namen, Formular weg", "Danke, Änne!" in p.inner_text("#ergebnis") and "ありがとうございます" in p.inner_text("#ergebnis") and not p.locator("#f").is_visible()); print("---\n" + m[0]["body"] + "\n---")
     p.click("#ergebnis button"); ok("Noch jemand: Formular ist leer", p.input_value("#vorname") == "" and not p.is_checked("#was-ausstellen"))
     fuell(p, vor="Schnell"); p.check("#was-workshop"); hol("/kaputt?1"); p.click("#senden"); p.wait_for_selector("#ergebnis h3"); hol("/kaputt?0")
     ok("Versand gestört: klare Meldung mit Mailadresse, Text bleibt", p.input_value("#vorname") == "Schnell" and p.locator("#ergebnis pre").is_visible() and "support@craftkai.com" in p.inner_text("#ergebnis") and p.is_enabled("#senden"))

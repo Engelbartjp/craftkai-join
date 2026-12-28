@@ -46,11 +46,11 @@
 
   function danke(vorname) {
     var h = el("h2", T.dankeH.replace("{nn}", wert("nachname")).replace("{n}", vorname)), b = el("button", T.nochmal, "knopf zart"); b.type = "button";
-    b.onclick = function () { f.reset(); f.hidden = $("gruss").hidden = false; erg.hidden = true; start = Date.now(); $("vorname").focus(); };
+    b.onclick = function () { f.reset(); f.hidden = false; erg.hidden = true; start = Date.now(); f.querySelector("input").focus(); };
     var ja = el("p", "ありがとうございます。"); ja.lang = "ja";
     erg.replaceChildren(h, ja, el("p", T.dankeT), b);
     if (document.documentElement.lang === "ja") ja.remove();
-    f.hidden = $("gruss").hidden = true; zeige();
+    f.hidden = true; zeige();
   }
   function vorschau() {
     var pre = el("pre", "An: " + AN + "\nBetreff: " + betreff() + "\n\n" + zeilen());
@@ -71,6 +71,8 @@
   f.addEventListener("submit", function (e) {
     e.preventDefault(); if (knopf.disabled) return;
     var falsch = Object.keys(PRUEF).filter(function (k) { var ok = PRUEF[k](); markiere(k, !ok); return !ok; });
+    var platz = function (k) { return [].indexOf.call(f.elements, k === "was" ? f.querySelector('[name="was"]') : $(k)); };
+    falsch.sort(function (a, b) { return platz(a) - platz(b); }); // auf der japanischen Seite steht der Nachname vorn
     fehl.hidden = !falsch.length; fehl.textContent = falsch.length ? T.fehlt : "";
     if (falsch.length) { (falsch[0] === "was" ? f.querySelector('[name="was"]') : $(falsch[0])).focus(); return; }
     erg.hidden = true;

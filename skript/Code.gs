@@ -9,7 +9,7 @@ var BETREFF = 'Workshop Producer Interessent';
 var MAX_PRO_TAG = 80;
 var MIN_MS = 4000; // so schnell füllt kein Mensch das Formular aus
 var WAS = { ausstellen: 'Ausstellen', verkaufen: 'Verkaufen', workshop: 'Workshop geben' };
-var WANN = { mai: 'Event Mai 2027', oktober: 'Event Oktober 2027', november: 'Event November 2027', studio: 'Studio Berlin (ganzjährig)' };
+var WANN = { mai: 'Event Mai 2027', august: 'Event August 2027', herbst: 'Event Oktober / November 2027', oktober: 'Event Oktober 2027', november: 'Event November 2027', studio: 'Studio Berlin (ganzjährig)' };
 
 function doPost(e) {
   try {
