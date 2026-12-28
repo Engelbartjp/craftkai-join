@@ -19,7 +19,7 @@ T = {
   leisteB="Events 2027", leiste="Handwerk aus Japan und Europa in Berlin, Frankfurt & Hamburg",
   h1="Wir suchen Leute, die mit den Händen arbeiten.",
   wort=["Auch 2027 kannst Du bei Craftkai Handwerk und Kunst aus Japan und Europa entdecken, kaufen und selbst ausprobieren.",
-        "Beim ersten Mal, im Oktober 2026 in Berlin, waren auch Handwerker aus Japan dabei, und die Besucher waren begeistert.",
+        "Beim ersten Mal, im Oktober 2026 in Berlin, waren 12 Workshop-Produzenten und 26 Aussteller dabei, darunter auch Handwerker aus Japan. Die Besucher waren begeistert.",
         "Das „kai“ in Craftkai kommt vom japanischen Zeichen <span lang=\"ja\">会</span> und steht für das Zusammenkommen von Menschen.",
         "Wir bringen Leute aus verschiedenen Handwerken und Ländern zusammen, die Können, Wissen und Kultur miteinander teilen. Davon sollen Aussteller und Besucher gleichermaßen etwas haben.",
         "Eine Mappe oder Website brauchst Du nicht. Erzähl uns, was Dir an Deinem Handwerk wichtig ist, woran Du arbeitest und was dabei entsteht.",
