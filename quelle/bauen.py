@@ -30,7 +30,7 @@ T = {
 <p>Mehr von mir gibt es hier: {web}</p>""",
   cap=dict(vorname="Vorname", nachname="Nachname, kein Künstlername", handwerk="Dein Handwerk oder Deine Kunst (freiwillig)", email="E-Mail", telefon="Telefon", web="Website oder Instagram (freiwillig)"),
   wasL="Ich wäre gerne dabei und möchte", was=dict(ausstellen="ausstellen", verkaufen="verkaufen", workshop="einen Workshop geben"),
-  wannL="Am liebsten", wann=dict(mai="im Mai", august="im August", herbst="im Oktober / November", studio="zwischendurch in Eurem Studio in Berlin"),
+  wannL="Am liebsten", wann=dict(mai="im Mai", august="im August", herbst="im Oktober / November", studio="zwischendurch im Craftkai Studio in Berlin"),
   senden="Vorstellung abschicken",
   unver="Das ist unverbindlich und kostet nichts. Die Konditionen für die Events besprechen wir vorher mit Dir.",
   b2b="Diese Seite richtet sich an Betriebe, Selbstständige und freiberuflich Tätige, auch im Nebenerwerb (§ 14 BGB).",
