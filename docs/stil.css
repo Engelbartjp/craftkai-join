@@ -1,0 +1,110 @@
+/* Dieselben Schriften wie craftkai.com: Fraunces mit optischer Größe (opsz), Inter Tight */
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-opsz-normal.woff2) format("woff2");}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-ext-opsz-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-opsz-italic.woff2) format("woff2");}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-ext-opsz-italic.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-tight-latin-wght-normal.woff2) format("woff2");}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-tight-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:"Logo JP";font-display:swap;src:url(fonts/noto-serif-jp-logo.woff2) format("woff2")}
+
+/* Farben von craftkai.com */
+:root{color-scheme:light;--plaster:#dfd9cf;--porcelain:#f3eee5;--sumi:#1f1b18;--grau:#524f48;--stein:#b7aea2;--nacht:#2a2723;--ton:#a96f45;--rot:#8d4a3a;--rottief:#733a2d;--fehler:#9a2412;
+--serif:"Fraunces","Instrument Serif","Noto Serif JP","Times New Roman",serif;--sans:"Inter Tight","Noto Sans JP",system-ui,sans-serif;--rand:clamp(18px,2.5vw,32px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;color:var(--sumi);font:400 16px/1.7 var(--sans);letter-spacing:.005em;-webkit-font-smoothing:antialiased;font-optical-sizing:auto;background:var(--plaster) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.12  0 0 0 0 0.10  0 0 0 0 0.09  0 0 0 0.04 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.025em;margin:0}
+h2{font-size:30px;line-height:1.2}
+h3{font-size:24px;line-height:1.25}
+p{margin:0;text-wrap:pretty}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--sumi);outline-offset:3px}
+[hidden]{display:none!important}
+.sprung{position:absolute;left:-9999px}.sprung:focus{left:16px;top:8px;background:var(--porcelain);padding:10px 14px;z-index:9}
+
+/* Kopf wie craftkai.com */
+.kopf{display:flex;align-items:center;gap:24px;padding:20px var(--rand) 17px;border-bottom:1px solid var(--stein)}
+.logo{text-decoration:none;font:500 36px/40px var(--serif);letter-spacing:-.025em;margin-right:auto;white-space:nowrap}
+.logo small{display:block;font:400 9.6px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--grau);margin-bottom:6px}
+.logo i{font:normal 400 25.6px/1 "Logo JP",serif;color:var(--ton);margin-left:9px}
+.menue{display:flex;gap:clamp(20px,3vw,41px);margin-right:auto}
+.menue a{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;text-decoration:none;color:var(--grau);padding:10px 0}.menue a:hover{color:var(--rot)}
+.sprache{display:flex;flex:none;gap:2px}
+.sprache a{display:grid;place-items:center;min-width:44px;min-height:44px;font-size:12px;letter-spacing:.18em;text-indent:.18em;text-decoration:none;color:var(--grau)}
+.sprache [aria-current]{background:#8a5631;color:#fff}
+.leiste{display:flex;align-items:center;gap:16px;background:var(--sumi);color:var(--plaster);padding:9px var(--rand)}
+.leiste b{flex:none;font:400 10.4px/1.5 var(--sans);letter-spacing:.32em;text-transform:uppercase;padding-right:16px;border-right:1px solid #6c6a63;white-space:nowrap}
+.leiste span{font:italic 400 16px/1.5 var(--serif)}
+
+/* Einladung */
+.ein{display:grid;grid-template-columns:minmax(0,1fr) 340px;column-gap:clamp(40px,8vw,130px);align-items:end;padding:clamp(36px,5.5vw,76px) var(--rand) clamp(36px,4.5vw,60px)}
+.ein h1{font-size:clamp(38px,5.3vw,70px);line-height:1.06;max-width:13em;grid-column:1/-1;margin-bottom:clamp(22px,2.8vw,38px)}
+.ein .wort{max-width:58ch;font-size:18px;line-height:1.65;color:var(--grau);display:grid;gap:14px}
+.orte{margin:0;padding:0}
+.orte div{padding:11px 0 12px;border-top:1px solid var(--stein)}
+.orte dt{font:400 24px/1.25 var(--serif);letter-spacing:-.015em}
+.orte dd{margin:1px 0 0;color:var(--grau)}
+
+/* Vorstellung: ein Text zum Ausfüllen, rechts bis an den Bildschirmrand */
+.blatt{margin-left:var(--rand);background:var(--porcelain);padding:clamp(30px,4.6vw,66px) clamp(18px,5vw,76px) clamp(32px,4vw,56px)}
+.satz{font:400 clamp(24px,2.55vw,34px)/1.35 var(--serif);letter-spacing:-.018em;max-width:35em}
+.satz p{margin-bottom:.62em}
+.satz .gruss{margin-bottom:.5em}
+.l{display:inline-flex;flex-direction:column;vertical-align:baseline;max-width:100%;margin-bottom:.12em}
+.l input{font:italic 400 1em/1.34 var(--serif);font-variation-settings:'opsz' 17;font-variant-numeric:lining-nums;letter-spacing:-.015em;color:var(--rot);background:none;border:0;border-bottom:1.5px solid var(--sumi);border-radius:0;padding:0 .12em;width:100%;-webkit-appearance:none;appearance:none}
+.l input:focus{outline:0;border-bottom-color:var(--rot);box-shadow:0 2.5px 0 var(--rot)}
+.l input:-webkit-autofill{-webkit-text-fill-color:var(--rot);box-shadow:inset 0 0 0 99px var(--porcelain)}
+.l small,.fehltext{font:400 13.5px/1.45 var(--sans);letter-spacing:.005em;color:var(--grau);margin-top:5px}
+.fehltext,.l .fehltext{color:var(--fehler);font-weight:600}
+.l [aria-invalid=true]{border-bottom:2.5px solid var(--fehler)}
+.w-vorname{width:8.6em}.w-nachname{width:9.6em}.w-handwerk{width:18.5em}.w-email{width:11.4em}.w-telefon{width:9em}.w-web{width:14.5em}
+fieldset{border:0;margin:0 0 .62em;padding:0}
+legend{padding:.08em 0;float:left;margin-right:.36em}
+.k{display:inline-flex;align-items:baseline;gap:.34em;margin-right:.72em;padding:.08em 0;cursor:pointer;white-space:nowrap}
+.k input{position:relative;top:.09em;flex:none;-webkit-appearance:none;appearance:none;width:.74em;height:.74em;min-width:22px;min-height:22px;margin:0;border:1.5px solid var(--sumi);border-radius:0;background:#fbf8f2;cursor:pointer;font-size:1em}
+.k input::after{content:"";position:absolute;left:-.06em;bottom:.04em;width:1.12em;height:1.12em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath fill='%238d4a3a' d='M5.4 26.2c3.6 2.5 7 7.6 9.5 13.2C20.700 25.300 30.200 11.700 45.200 1.600c1.400-.8 2.400.4 1.300 1.500C34.500 14.500 25.300 29.500 19.400 46.700c-1 2.700-4.200 2.700-5.200.1C11.700 40 8.400 34 3.700 29.800c-2-1.900-.6-5 1.700-3.600z'/%3E%3C/svg%3E") center/contain no-repeat;clip-path:inset(-10% 100% -10% -10%)}
+.k input:checked::after{clip-path:inset(-10%);transition:clip-path .28s ease-out}
+.k:hover input{background:#fff}
+.k [aria-invalid=true]{border:2.5px solid var(--fehler)}
+fieldset .fehltext{display:block}
+.falle{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ab{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px clamp(28px,4vw,56px);align-items:start;margin-top:clamp(26px,3vw,40px)}
+.knopf{display:inline-block;min-height:54px;padding:15px 26px;border:0;border-radius:0;background:var(--rot);color:#fff;font:600 16px/24px var(--sans);letter-spacing:.005em;cursor:pointer}
+.knopf:hover{background:var(--rottief)}.knopf:disabled{opacity:.65;cursor:default}
+.knopf.zart{background:none;color:inherit;border:1px solid var(--sumi);min-height:46px;padding:10px 18px}.knopf.zart:hover{background:var(--plaster)}
+.recht{font-size:14px;line-height:1.6;color:var(--grau);max-width:74ch;display:grid;gap:8px}
+#fehler{grid-column:1/-1;margin:0;font-size:15px}
+.ergebnis{display:grid;gap:14px;outline:none;max-width:680px;justify-items:start}
+.ergebnis h2{font-size:clamp(36px,4.6vw,58px);line-height:1.08}
+.ergebnis p{font-size:18px}
+form:not([hidden])+.ergebnis{margin-top:34px}
+.ergebnis pre{margin:0;padding:18px 20px;background:#fff;font:400 15px/1.6 var(--sans);white-space:pre-wrap;overflow-wrap:anywhere;width:100%}
+.reihe{display:flex;flex-wrap:wrap;gap:10px}
+
+/* Danach und Studio */
+.rest{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(40px,8vw,130px);padding:clamp(48px,6.5vw,92px) var(--rand) clamp(56px,7.5vw,108px)}
+.rest h2{margin-bottom:12px}
+.rest p{max-width:56ch;color:var(--grau);font-size:17px}.rest p+p{margin-top:12px}
+
+/* Fuß wie craftkai.com */
+.fuss{background:var(--nacht);color:var(--porcelain);padding:22px var(--rand);display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
+.fuss b{font:400 16px/1.5 var(--serif);letter-spacing:.025em;margin-right:12px}
+.fuss a{display:inline-flex;align-items:center;min-height:44px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:#c9c1b4}.fuss a:hover{color:#fff}
+
+/* Rechtstext */
+.text{max-width:800px;padding:clamp(32px,5vw,64px) var(--rand) 80px}
+.text h1{font-size:clamp(32px,3.6vw,44px);line-height:1.15;margin-bottom:8px;hyphens:auto}.text h2{font-size:20px;font-weight:600;line-height:1.5;margin:32px 0 6px}
+.text p,.text ul{margin:0 0 12px;max-width:72ch;color:var(--grau)}.text ul{padding-left:20px}.text li{margin-bottom:6px}
+
+@media(max-width:1060px){.menue{display:none}}
+@media(max-width:860px){.ein,.rest{grid-template-columns:minmax(0,1fr)}.ein{row-gap:30px}.ein h1{margin-bottom:-4px}.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){
+ .logo{font-size:31px;line-height:36px}.logo small{letter-spacing:.14em}
+ .leiste{align-items:flex-start}.leiste b{line-height:24px;padding-right:12px;letter-spacing:.2em}
+ .ein .wort{font-size:17px}
+ .blatt{margin-left:0;padding-inline:var(--rand)}
+ .l{display:flex;width:100%!important;margin:.1em 0 .5em}
+ legend{float:none;margin-bottom:.15em}.k{margin-right:.6em;padding:.16em 0;white-space:normal}.satz br{display:none}
+ .knopf{width:100%}.knopf.zart{width:auto}
+}
+@media(max-width:360px){.kopf{gap:10px}.logo{font-size:28px}.logo small{letter-spacing:.06em;font-size:9.2px}.sprache{gap:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
