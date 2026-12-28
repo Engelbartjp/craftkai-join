@@ -5,7 +5,7 @@
  * Das Skript darf nur E-Mails senden. Es liest kein Postfach und speichert keine Angaben.
  */
 var EMPFAENGER = 'support@craftkai.com';
-var BETREFF = 'Workshop Producer interessant';
+var BETREFF = 'Workshop Producer Interessent';
 var MAX_PRO_TAG = 80;
 var MIN_MS = 4000; // so schnell füllt kein Mensch das Formular aus
 var WAS = { ausstellen: 'Ausstellen', verkaufen: 'Verkaufen', workshop: 'Workshop geben' };
@@ -28,7 +28,7 @@ function doPost(e) {
     var speicher = CacheService.getScriptCache(), marke = 'j' + kurz(zeilen.join('|').toLowerCase());
     if (speicher.get(marke)) return antwort(true); // dieselbe Anfrage kam in den letzten 6 Stunden schon an
     if (!nochPlatz()) return antwort(false);
-    MailApp.sendEmail({ to: EMPFAENGER, subject: BETREFF, body: zeilen.join('\n'), name: 'Craftkai Join', replyTo: mail });
+    MailApp.sendEmail({ to: EMPFAENGER, subject: BETREFF + ': ' + vor + ' ' + nach, body: zeilen.join('\n'), name: 'Craftkai Join', replyTo: mail });
     speicher.put(marke, '1', 21600);
     return antwort(true);
   } catch (err) {

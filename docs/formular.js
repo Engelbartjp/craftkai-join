@@ -2,7 +2,7 @@
   "use strict";
   var f = document.getElementById("f"); if (!f) return;
   var T = JSON.parse(document.getElementById("texte").textContent);
-  var ZIEL = f.dataset.ziel, AN = "support@craftkai.com", BETREFF = T.betreff, start = Date.now();
+  var ZIEL = f.dataset.ziel, AN = "support@craftkai.com", start = Date.now();
   var $ = function (id) { return document.getElementById(id); };
   var erg = $("ergebnis"), knopf = $("senden"), fehl = $("fehler");
   var TEXTE = ["vorname", "nachname", "email", "telefon", "handwerk", "web"];
@@ -34,6 +34,8 @@
     return z.filter(function (p) { return p[1]; }).map(function (p) { return p[0] + ": " + p[1]; }).join("\n");
   }
 
+  function betreff() { return T.betreff + ": " + wert("vorname") + " " + wert("nachname"); }
+
   function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
   function kopierKnopf(text) {
     var b = el("button", T.kopieren, "knopf zart"); b.type = "button";
@@ -49,12 +51,12 @@
     f.hidden = true; zeige();
   }
   function vorschau() {
-    var pre = el("pre", "An: " + AN + "\nBetreff: " + BETREFF + "\n\n" + zeilen());
+    var pre = el("pre", "An: " + AN + "\nBetreff: " + betreff() + "\n\n" + zeilen());
     erg.replaceChildren(el("h3", T.vorschauH), el("p", T.vorschauT), pre); zeige();
   }
   function panne() {
     var t = zeilen(), a = el("a", AN), p = el("p", T.panneT + " ");
-    a.href = "mailto:" + AN + "?subject=" + encodeURIComponent(BETREFF) + "&body=" + encodeURIComponent(t.replace(/\n/g, "\r\n"));
+    a.href = "mailto:" + AN + "?subject=" + encodeURIComponent(betreff()) + "&body=" + encodeURIComponent(t.replace(/\n/g, "\r\n"));
     p.append(a);
     var r = el("div", "", "reihe"); r.append(kopierKnopf(t));
     erg.replaceChildren(el("h3", T.panneH), p, el("pre", t), r); zeige();

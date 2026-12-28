@@ -25,7 +25,7 @@ try:
     p.check("#was-verkaufen"); p.check("#wann-mai"); p.check("#wann-studio"); p.fill("#handwerk", "Keramik,\nRaku & <b>Holz</b>"); p.fill("#web", "@aenne")
     p.wait_for_timeout(4100); p.click("#senden"); p.wait_for_selector("#ergebnis h2")
     m = mails(); ok("genau eine Mail an support@craftkai.com", len(m) == 1 and m[0]["to"] == "support@craftkai.com")
-    ok("Betreff stimmt", m[0]["subject"] == "Workshop Producer interessant"); ok("Antwort geht an die Person", m[0]["replyTo"] == "aenne@example.org")
+    ok("Betreff stimmt", m[0]["subject"] == "Workshop Producer Interessent: Änne Müller-Şahin"); ok("Antwort geht an die Person", m[0]["replyTo"] == "aenne@example.org")
     ok("alle Angaben in der Mail", all(x in m[0]["body"] for x in ["Vorname: Änne", "Nachname: Müller-Şahin", "Telefon: +49 (30) 1234-56", "Möchte: Ausstellen, Verkaufen", "Event Mai 2027, Studio Berlin", "Raku & <b>Holz</b>", "@aenne"]))
     ok("Danke mit Namen, Formular weg", "Danke, Änne!" in p.inner_text("#ergebnis") and not p.locator("#f").is_visible()); print("---\n" + m[0]["body"] + "\n---")
     p.click("#ergebnis button"); ok("Noch jemand: Formular ist leer", p.input_value("#vorname") == "" and not p.is_checked("#was-ausstellen"))
