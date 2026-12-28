@@ -8,7 +8,7 @@
   var TEXTE = ["vorname", "nachname", "email", "telefon", "handwerk", "web"];
   var MAIL = /^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]{2,}$/;
 
-  function wert(k) { return $(k).value.replace(/\s+/g, " ").trim(); }
+  function wert(k) { var s = $(k).value; if (k === "telefon" || k === "email") s = s.normalize("NFKC"); return s.replace(/\s+/g, " ").trim(); }
   function haken(n) { return Array.prototype.map.call(f.querySelectorAll('[name="' + n + '"]:checked'), function (e) { return e.value; }); }
   function telOk(s) { var z = s.replace(/\D/g, "").length; return /^[+\d][\d\s()\/.\-]*$/.test(s) && z >= 6 && z <= 16; }
   var PRUEF = {
@@ -45,10 +45,11 @@
   function zeige() { erg.hidden = false; erg.focus(); }
 
   function danke(vorname) {
-    var h = el("h2", T.dankeH.replace("{n}", vorname)), b = el("button", T.nochmal, "knopf zart"); b.type = "button";
+    var h = el("h2", T.dankeH.replace("{nn}", wert("nachname")).replace("{n}", vorname)), b = el("button", T.nochmal, "knopf zart"); b.type = "button";
     b.onclick = function () { f.reset(); f.hidden = $("gruss").hidden = false; erg.hidden = true; start = Date.now(); $("vorname").focus(); };
     var ja = el("p", "ありがとうございます。"); ja.lang = "ja";
     erg.replaceChildren(h, ja, el("p", T.dankeT), b);
+    if (document.documentElement.lang === "ja") ja.remove();
     f.hidden = $("gruss").hidden = true; zeige();
   }
   function vorschau() {

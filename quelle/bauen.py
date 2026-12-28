@@ -14,20 +14,21 @@ WAS = ["ausstellen", "verkaufen", "workshop"]; WANN = ["mai", "oktober", "novemb
 T = {
 "de": dict(
   titel="Mitmachen bei den Craftkai-Events 2027", beschr="Craftkai sucht Leute, die mit den Händen arbeiten, für die Events im Mai, Oktober und November 2027 in Berlin und Hamburg. Stell Dich kurz vor.",
-  sprung="Direkt zur Vorstellung", club="Gemeinschaft der Handwerker", sprwahl="Sprache", menue="Craftkai", start="Zur Startseite von Craftkai",
+  hin="Gleich vorstellen", sprung="Direkt zur Vorstellung", club="Gemeinschaft der Handwerker", sprwahl="Sprache", menue="Craftkai", start="Zur Startseite von Craftkai",
   nav=[("Start","/"),("Artikel","/articles"),("Workshops","/workshops"),("Produkte","/products"),("Dienste","/services")],
-  leisteB="Events 2027", leiste="Handwerk aus Japan und Europa in Berlin & Hamburg", hajime="So beginnt man in Japan, wenn man sich vorstellt: hajimemashite.",
+  leisteB="Events 2027", leiste="Handwerk aus Japan und Europa in Berlin & Hamburg",
   h1="Wir suchen Leute, die mit den Händen arbeiten.",
   wort=["2027 machen wir wieder Events, auf denen Handwerk und Kunst aus Japan und Europa gezeigt, verkauft und ausprobiert werden. Beim ersten, im Oktober 2026 in Berlin, waren 26 Aussteller dabei und rund 3.500 Leute kamen vorbei. Sieben Handwerker reisten dafür aus Japan an.",
         "Das <span lang=\"ja\">会</span> in Craftkai liest man kai, es steht für Zusammenkommen. Wir möchten eine gute Mischung zusammenbringen, damit sich der Tag für alle lohnt: für Dich, für Deine Nachbarn am Stand nebenan und für die Besucher. Eine Mappe oder eine eigene Website brauchst Du nicht. Erzähl uns einfach, wer Du bist und was Du machst."],
   orte=[("Mai","Berlin, Schwerpunkt Holz"),("Oktober und November","Berlin und Hamburg")],
   satz="""<p class="gruss">Hallo Craftkai,</p>
-<p>ich heiße {vorname} {nachname}<br> und mache {handwerk}.</p>
+<p>ich heiße {vorname} {nachname}</p>
+<p>und mache {handwerk}</p>
 {was}
 {wann}
-<p>Ihr erreicht mich unter {email} oder {telefon}.</p>
+<p>Ihr erreicht mich unter {email} <span>oder</span> {telefon}</p>
 <p>Mehr von mir gibt es hier: {web}</p>""",
-  cap=dict(vorname="Vorname", nachname="Nachname, bitte kein Künstlername", handwerk="Dein Handwerk oder Deine Kunst (freiwillig)", email="E-Mail", telefon="Telefon", web="Website oder Instagram (freiwillig)"),
+  cap=dict(vorname="Vorname", nachname="Nachname, kein Künstlername", handwerk="Dein Handwerk oder Deine Kunst (freiwillig)", email="E-Mail", telefon="Telefon", web="Website oder Instagram (freiwillig)"),
   wasL="Ich wäre gerne dabei und möchte", was=dict(ausstellen="ausstellen", verkaufen="verkaufen", workshop="einen Workshop geben"),
   wannL="Am liebsten", wann=dict(mai="im Mai", oktober="im Oktober", november="im November", studio="zwischendurch in Eurem Studio in Berlin"),
   senden="Vorstellung abschicken",
@@ -45,20 +46,21 @@ T = {
     vorschauH="Vorschau: Es wurde nichts gesendet", vorschauT="So sieht die Mail aus, die später ankommt:", panneH="Das Senden hat nicht geklappt", panneT="Versuche es bitte noch einmal, oder schick uns den Text direkt an", kopieren="Text kopieren", kopiert="Kopiert")),
 "en": dict(
   titel="Take part in the Craftkai events 2027", beschr="Craftkai is looking for people who work with their hands for its events in Berlin and Hamburg in May, October and November 2027. Introduce yourself in a few lines.",
-  sprung="Skip to the introduction", club="Community of makers", sprwahl="Language", menue="Craftkai", start="Go to the Craftkai homepage",
+  hin="Introduce yourself", sprung="Skip to the introduction", club="Community of makers", sprwahl="Language", menue="Craftkai", start="Go to the Craftkai homepage",
   nav=[("Home","/"),("Articles","/articles"),("Workshops","/workshops"),("Products","/products"),("Services","/services")],
-  leisteB="Events 2027", leiste="Craft from Japan and Europe in Berlin & Hamburg", hajime="How you begin in Japan when you introduce yourself: hajimemashite.",
+  leisteB="Events 2027", leiste="Craft from Japan and Europe in Berlin & Hamburg",
   h1="We are looking for people who work with their hands.",
   wort=["In 2027 we are holding more events where craft and art from Japan and Europe are shown, sold and tried out. At the first one, in Berlin in October 2026, there were 26 exhibitors and around 3,500 people came by. Seven makers travelled from Japan for it.",
         "The <span lang=\"ja\">会</span> in Craftkai is read kai and stands for coming together. We want to bring together a good mix, so that the day is worthwhile for everyone: for you, for your neighbours at the next stand and for the visitors. You do not need a portfolio or your own website. Just tell us who you are and what you make."],
   orte=[("May","Berlin, with a focus on wood"),("October and November","Berlin and Hamburg")],
   satz="""<p class="gruss">Hello Craftkai,</p>
-<p>my name is {vorname} {nachname}<br> and I make {handwerk}.</p>
+<p>my name is {vorname} {nachname}</p>
+<p>and I make {handwerk}</p>
 {was}
 {wann}
-<p>You can reach me at {email} or {telefon}.</p>
+<p>You can reach me at {email} <span>or</span> {telefon}</p>
 <p>There is more of my work here: {web}</p>""",
-  cap=dict(vorname="First name", nachname="Last name, not an artist name please", handwerk="Your craft or art (optional)", email="Email", telefon="Phone", web="Website or Instagram (optional)"),
+  cap=dict(vorname="First name", nachname="Last name, not an artist name", handwerk="Your craft or art (optional)", email="Email", telefon="Phone", web="Website or Instagram (optional)"),
   wasL="I would like to take part and", was=dict(ausstellen="exhibit", verkaufen="sell", workshop="run a workshop"),
   wannL="Preferably", wann=dict(mai="in May", oktober="in October", november="in November", studio="in between, at your studio in Berlin"),
   senden="Send introduction",
@@ -74,6 +76,37 @@ T = {
     fehlt="Something is missing, we have marked it in red.", fehler=dict(vorname="Please add your first name", nachname="Please add your last name", email="Please check your email", telefon="Please check the number", was="Please tick at least one"),
     sendet="Sending", dankeH="Thank you, {n}!", dankeT="Your introduction has reached us. We will read it and get in touch by email or phone.", nochmal="Introduce someone else",
     vorschauH="Preview: nothing was sent", vorschauT="This is the email that will arrive later:", panneH="Sending did not work", panneT="Please try again, or send us the text directly at", kopieren="Copy text", kopiert="Copied")),
+"ja": dict(
+  titel="2027年イベント 作り手募集", beschr="Craftkaiは、2027年5月・10月・11月にベルリンとハンブルクで開くイベントに参加してくださる、手でものをつくる方を探しています。",
+  hin="自己紹介へ進む", sprung="自己紹介フォームへ", club="職人のコミュニティ", sprwahl="言語", menue="Craftkai", start="Craftkaiのトップページへ",
+  nav=[("ホーム","/"),("記事","/articles"),("ワークショップ","/workshops"),("商品","/products"),("サービス","/services")],
+  leisteB="2027年イベント", leiste="日本とヨーロッパの手しごと、ベルリンとハンブルクで",
+  h1="<span>手でつくる人を、</span><span>探しています。</span>",
+  wort=["2027年も、日本とヨーロッパの工芸やアートを見て、買って、体験できるイベントを開きます。2026年10月にベルリンで開いた第1回には、26の出展者が集まり、約3,500人が来場しました。日本からも7人の職人が参加しました。",
+        "Craftkaiの「会」には、人が集まるという意味を込めています。出展する方にも、お隣のブースの方にも、来てくださる方にも、よい一日になるような顔ぶれにしたいと考えています。作品集やウェブサイトがなくてもかまいません。どんな方で、何をつくっているのか、気軽に教えてください。"],
+  orte=[("5月","ベルリン（木工が中心）"),("10月・11月","ベルリン、ハンブルク")],
+  satz="""<p>名前は {nachname} {vorname} です。</p>
+<p>{handwerk} をつくっています。</p>
+{was}
+{wann}
+<p>連絡先は {email} <span>または</span> {telefon} です。</p>
+<p>作品はこちらで見られます。 {web}</p>""",
+  cap=dict(vorname="名", nachname="姓（本名でお願いします）", handwerk="つくっているもの、技法など（任意）", email="メールアドレス", telefon="電話番号", web="ウェブサイトまたはInstagram（任意）"),
+  wasL="イベントでやってみたいことは", was=dict(ausstellen="展示", verkaufen="販売", workshop="ワークショップ"),
+  wannL="希望の時期は", wann=dict(mai="5月", oktober="10月", november="11月", studio="イベント以外の時期に、ベルリンのスタジオを使いたい"),
+  senden="自己紹介を送る",
+  unver="この時点で参加が決まるものではなく、費用もかかりません。イベントの参加条件は、事前に個別にご説明します。",
+  b2b="このページは、事業者、個人事業主、フリーランスの方（副業を含む）を対象としています（ドイツ民法第14条）。",
+  ds="いただいた情報は、メールまたは電話でのご連絡と、イベントの企画のためにのみ使用します（GDPR第6条1項b・f）。利用への異議は、いつでも support@craftkai.com までお知らせください。詳しくは", dsn="をご覧ください。",
+  dsl="事業者の方向けプライバシーのご案内",
+  rest=[("送信したあとは",["お送りいただいた内容は、すべて私たちが読み、メールまたは電話でご連絡します。そのうえで、お持ちいただくものや、合いそうなイベント、必要なものなどをご相談します。","詳しい日程と会場は、決まり次第お知らせします。"]),
+        ("ベルリンのスタジオ",["イベントのない時期には、ワークショップなどに私たちのスタジオをご利用いただけます。一緒に販売や発信ができそうなものがあれば、あわせてお書きください。"])],
+  imp="運営者情報", priv="プライバシー",
+  nojs="送信にはJavaScriptが必要です。メールでもご連絡いただけます：",
+  js=dict(betreff="Workshop Producer Interessent", offen="noch offen", was=dict(ausstellen="Ausstellen", verkaufen="Verkaufen", workshop="Workshop geben"), wann=dict(mai="Event Mai 2027", oktober="Event Oktober 2027", november="Event November 2027", studio="Studio Berlin (ganzjährig)"),
+    fehlt="未入力の項目があります。赤い印のところをご確認ください。", fehler=dict(vorname="名を入力してください", nachname="姓を入力してください", email="メールアドレスをご確認ください", telefon="電話番号をご確認ください", was="一つ以上選んでください"),
+    sendet="送信中", dankeH="{nn}様、ありがとうございます。", dankeT="お送りいただいた内容を受け取りました。確認のうえ、メールまたは電話でご連絡します。", nochmal="別の方の紹介を送る",
+    vorschauH="プレビュー：まだ送信されていません", vorschauT="実際には、次のメールが届きます：", panneH="送信できませんでした", panneT="もう一度お試しいただくか、本文を次の宛先にお送りください：", kopieren="本文をコピー", kopiert="コピーしました")),
 }
 RECHT = {
 "de": ("Datenschutzhinweise für Geschäftskontakte", "Stand: 28. Dezember 2026", """
@@ -140,14 +173,46 @@ RECHT = {
 <p>A short message to support@craftkai.com is enough. You can also complain to a supervisory authority. The one responsible for us is the Berlin Commissioner for Data Protection and Freedom of Information, Alt-Moabit 59-61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de">www.datenschutz-berlin.de</a>.</p>
 <p>There is no automated decision-making within the meaning of Art. 22 GDPR. People decide who takes part in the events.</p>
 <p>The website craftkai.com has its own <a href="https://craftkai.com/datenschutz">privacy policy</a>.</p>"""),
+"ja": ("事業者の方向けプライバシーのご案内", "2026年12月28日現在。ドイツ語版と内容が異なる場合は、ドイツ語版が優先します。", """
+<p>このご案内は join.craftkai.com に適用されます。このページは、事業者、個人事業主、フリーランスの方（ドイツ民法第14条の事業者）を対象としています。仕事上のやり取りであっても、お名前、メールアドレス、電話番号は個人データにあたります。そのため、GDPR（EU一般データ保護規則）第13条に基づいてご説明します。</p>
+<h2>1. 責任者</h2>
+<p>Tomoko Engelbart-Igami, IgamiLab<br>Chausseestraße 41b, 10115 Berlin, Germany<br>メール：support@craftkai.com<br>電話：+49 30 3435-9582</p>
+<p>法律上の義務がないため、データ保護責任者は置いていません。</p>
+<h2>2. フォームで扱う情報</h2>
+<p>ご入力いただいた姓、名、メールアドレス、電話番号、希望する参加内容を扱います。ご記入があれば、希望するイベント、つくっているもの、ウェブサイトやInstagramも扱います。このほか、選択された言語と、迷惑送信を防ぐために入力にかかった時間も受け取ります。</p>
+<p>情報は次の目的で使用します。</p>
+<ul><li>お問い合わせの内容を確認し、メールまたは電話でご連絡するため</li><li>イベントの参加者を選び、イベントを企画するため</li><li>スタジオの利用を希望された場合に、そのご相談をするため</li></ul>
+<p>ご本人が契約の当事者になることを希望される場合、法的根拠はGDPR第6条1項bです。事業者に代わってご記入いただく場合などは、GDPR第6条1項fです。私たちの正当な利益は、仕事上のつながりをつくり、イベントを丁寧に準備することにあります。</p>
+<p>このフォームから、ニュースレターに登録されることはありません。情報を販売したり、広告のために第三者へ渡したりすることもありません。</p>
+<h2>3. 必須の項目</h2>
+<p>情報を提供する義務はありません。ただし、お名前、メールアドレス、電話番号、希望する参加内容がない場合は、お問い合わせに対応できません。そのほかの項目は任意です。</p>
+<h2>4. 情報を受け取る相手</h2>
+<ul>
+<li><b>Google Ireland Limited（ダブリン）：</b>フォームの内容は、私たちのGoogle WorkspaceアカウントのGoogle Apps Scriptを通じて、メールで届きます。Googleは私たちの委託を受けて情報を処理します（GDPR第28条）。送信時には、技術上の理由からIPアドレスもGoogleに伝わります。</li>
+<li><b>INWX GmbH &amp; Co. KG（ベルリン）：</b>support@craftkai.com のメールボックスを管理しています。INWXも、私たちの委託を受けて情報を処理します。</li>
+<li><b>GitHub, Inc.（米国サンフランシスコ）：</b>このページを配信しており（GitHub Pages）、安全のために訪問者のIPアドレスを保存します。法的根拠は、ページを安全かつ安定して運営するという私たちの正当な利益です（GDPR第6条1項f）。フォームの内容がGitHubに送られることはありません。</li>
+</ul>
+<p>Craftkaiの中では、イベントとスタジオの担当者だけが内容を見ます。</p>
+<h2>5. 米国への移転</h2>
+<p>GoogleとGitHubでは、データが米国で処理されることがあります。受け取る企業がEU-USデータプライバシーフレームワークの認証を受けている場合は、欧州委員会の十分性認定が適用されます（GDPR第45条）。それ以外の場合は、標準契約条項が適用されます（GDPR第46条）。</p>
+<h2>6. 保存期間</h2>
+<p>一緒にお仕事をすることにならなかった場合は、最後のご連絡から12か月以内に情報を削除します。契約を結んだ場合は、法律で定められた保存期間が適用されます（特にドイツ租税通則法第147条、ドイツ商法第257条）。</p>
+<h2>7. クッキーとフォント</h2>
+<p>このページはクッキーを使用せず、アクセス解析も行いません。フォントはこのページ自体に置いてあり、Googleからは読み込みません。</p>
+<h2>8. お客様の権利</h2>
+<p>開示（GDPR第15条）、訂正（第16条）、消去（第17条）、処理の制限（第18条）、データポータビリティ（第20条）を求める権利があります。</p>
+<p><b>異議を申し立てる権利（GDPR第21条）：正当な利益に基づくデータの処理に対しては、ご自身の特別な状況に関する理由により、いつでも異議を申し立てることができます。ダイレクトマーケティングのための利用に対しては、理由を示すことなく、いつでも異議を申し立てることができます。</b></p>
+<p>support@craftkai.com まで短いメールをお送りください。監督機関に苦情を申し立てることもできます。担当の監督機関は次のとおりです。Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59-61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de">www.datenschutz-berlin.de</a></p>
+<p>GDPR第22条にいう自動的な意思決定は行いません。イベントの参加者は、人が選びます。</p>
+<p>craftkai.com のウェブサイトには、別の<a href="https://craftkai.com/datenschutz">プライバシーポリシー</a>があります。</p>"""),
 }
-PF = {("de","start"):"", ("en","start"):"en/", ("de","ds"):"datenschutz/", ("en","ds"):"en/privacy/"}
+PF = {("de","start"):"", ("en","start"):"en/", ("de","ds"):"datenschutz/", ("en","ds"):"en/privacy/", ("ja","start"):"ja/", ("ja","ds"):"ja/privacy/"}
 
 def rahmen(l, art, titel, beschr, inhalt, ende=""):
     t = T[l]; hier = PF[l, art]; r = "../" * hier.count("/"); e = html.escape
     zu = lambda ll, aa: (r + PF[ll, aa] + IX) or "./"
-    spr = "".join(f'<a href="{zu(x, art)}" lang="{x}" hreflang="{x}"{" aria-current=page" if x == l else ""}>{x.upper()}</a>' for x in ("de", "en"))
-    alt = "".join(f'<link rel="alternate" hreflang="{x}" href="https://join.craftkai.com/{PF[x, art]}">' for x in ("de", "en"))
+    spr = "".join(f'<a href="{zu(x, art)}" lang="{x}" hreflang="{x}"{" aria-current=page" if x == l else ""}>{x.upper()}</a>' for x in ("de", "en", "ja"))
+    alt = "".join(f'<link rel="alternate" hreflang="{x}" href="https://join.craftkai.com/{PF[x, art]}">' for x in ("de", "en", "ja"))
     such = f'<meta name="claude:search" content="{e(beschr)}">' if a.vorschau else ""
     seite = f'''<!DOCTYPE html>
 <html lang="{l}">
@@ -172,6 +237,7 @@ def rahmen(l, art, titel, beschr, inhalt, ende=""):
 '''
     z = AUS / hier / "index.html"; z.parent.mkdir(parents=True, exist_ok=True); z.write_text(re.sub(r"(§|Art\.|Abs\.|lit\.) (?=\w)", "\\1\u00a0", seite), encoding="utf-8")
 
+SENK = '<p class="senkrecht" lang="ja">手でつくる人を、<br>探しています。</p>'
 EING = dict(vorname='type="text" autocomplete="given-name" maxlength="80"', nachname='type="text" autocomplete="family-name" maxlength="80"', handwerk='type="text" autocomplete="off" maxlength="300"',
   email='type="email" inputmode="email" autocomplete="email" maxlength="120"', telefon='type="tel" autocomplete="tel" maxlength="40"', web='type="text" inputmode="url" autocomplete="url" maxlength="300"')
 FREI = ("handwerk", "web")
@@ -183,19 +249,18 @@ for l, t in T.items():
         fehl = '<small class="fehltext" id="f-was" hidden></small>' if n == "was" else ""
         return f'<fieldset><legend>{t[n + "L"]}</legend>' + " ".join(f'<label class="k"><input type="checkbox" name="{n}" id="{n}-{k}" value="{k}"><span>{t[n][k]}</span></label>' for k in ks) + fehl + "</fieldset>"
     satz = t["satz"].format(was=kreuze("was", WAS), wann=kreuze("wann", WANN), **{k: luecke(k) for k in EING})
-    satz = re.sub(r"(</span>)([.])", r"\1", satz)  # kein Punkt hinter einer Lücke am Satzende
     ds = ("datenschutz/" if l == "de" else "privacy/") + IX
     abs_ = lambda xs: "".join(f"<p>{x}</p>" for x in xs)
     inhalt = f'''<div class="leiste"><b>{t["leisteB"]}</b><span>{html.escape(t["leiste"])}</span></div>
 <main>
-<section class="ein"><h1>{t["h1"]}</h1><p class="senkrecht" lang="ja">手でつくる人を、<br>探しています。</p><div class="wort">{abs_(t["wort"])}</div><dl class="orte">{"".join(f"<div><dt>{m}</dt><dd>{o}</dd></div>" for m, o in t["orte"])}</dl></section>
+<section class="ein"><h1>{t["h1"]}</h1>{SENK if l != "ja" else ""}<a class="knopf zumformular" href="#vorstellen">{t["hin"]}</a><div class="wort">{abs_(t["wort"])}</div><dl class="orte">{"".join(f"<div><dt>{m}</dt><dd>{o}</dd></div>" for m, o in t["orte"])}</dl></section>
 <section class="blatt" id="vorstellen" aria-label="{t["senden"]}">
-<div class="gruss-ja" id="gruss"><small>{t["hajime"]}</small><b lang="ja">はじめまして</b></div>
+<div class="gruss-ja" id="gruss"><b lang="ja">はじめまして</b></div>
 <form id="f" novalidate data-ziel="{html.escape(a.ziel or "")}">
 <div class="satz">{satz}</div>
 <div class="falle" aria-hidden="true"><input id="firma2" name="firma2" type="text" tabindex="-1" autocomplete="off"></div>
 <div class="ab"><p class="fehltext" id="fehler" role="alert" hidden></p><button class="knopf" id="senden" type="submit">{t["senden"]}</button>
-<div class="recht"><p>{t["unver"]}</p><p>{t["ds"]} <a href="{ds}">{t["dsl"]}</a>.</p><p>{t["b2b"]}</p></div></div>
+<div class="recht"><p>{t["unver"]}</p><p>{t["ds"]}{"" if l == "ja" else " "}<a href="{ds}">{t["dsl"]}</a>{t.get("dsn", ".")}</p><p>{t["b2b"]}</p></div></div>
 </form>
 <div class="ergebnis" id="ergebnis" tabindex="-1" aria-live="polite" hidden></div>
 <noscript><p class="fehltext">{t["nojs"]} support@craftkai.com</p></noscript>
@@ -211,4 +276,14 @@ if not a.vorschau:
     (AUS / "CNAME").write_text("join.craftkai.com")
     (AUS / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: https://join.craftkai.com/sitemap.xml\n")
     (AUS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>https://join.craftkai.com/{p}</loc></url>" for p in PF.values()) + "</urlset>\n")
+# Japanische Schrift: nur die Zeichen, die auf den Seiten vorkommen (braucht Noto CJK und fonttools, sonst bleibt der alte Stand)
+try:
+    import subprocess
+    alles = "".join(p.read_text("utf-8") for p in AUS.rglob("*.html"))
+    gross = (AUS / "ja/index.html").read_text("utf-8") + "".join(re.findall(r"<h[12]>.*?</h[12]>", alles))
+    gross = re.sub(r'<div class="(wort|recht)">.*?</div>|<div class="rest">.*?</main>', lambda m: "".join(re.findall(r"<h2>.*?</h2>", m[0])), gross, flags=re.S)
+    nur = lambda x: "".join(sorted({c for c in x if ord(c) > 0x2E7F}))
+    for quelle, ziel, nr, zeichen in (("NotoSerifCJK-Regular", "noto-serif-jp-voll", 0, nur(gross) + "会"), ("NotoSansCJK-Regular", "noto-sans-jp-voll", 0, nur(alles))):
+        subprocess.run(["pyftsubset", f"/usr/share/fonts/opentype/noto/{quelle}.ttc", f"--font-number={nr}", "--text=" + zeichen, "--layout-features=*", "--flavor=woff2", f"--output-file={AUS}/fonts/{ziel}.woff2"], check=True)
+except Exception as f: print("Schrift nicht neu gebaut:", f)
 print("fertig:", AUS)

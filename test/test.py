@@ -42,14 +42,16 @@ try:
     post(**{**g, "vorname": "X\r\nBcc: boese@x.de", "email": "c@d.de"}); ok("Zeilenumbruch wird entschärft", "Vorname: X Bcc" in mails()[-1]["body"] and "\n" not in mails()[-1]["subject"])
     p.goto(B + "/en/"); fuell(p, vor="Tom", mail="tom@example.org"); p.check("#was-workshop"); p.wait_for_timeout(4100); p.click("#senden"); p.wait_for_selector("#ergebnis h2")
     ok("Englisch: Danke und Mail auf Deutsch", "Thank you, Tom!" in p.inner_text("#ergebnis") and "Sprache: Englisch" in mails()[-1]["body"] and "Dabei: noch offen" in mails()[-1]["body"])
-    SEITEN = ["/", "/en/", "/datenschutz/", "/en/privacy/"]
-    for w in (320, 375, 768, 940, 1280, 1920):
+    p.goto(B + "/ja/"); fuell(p, vor="太郎", nach="山田", mail="ｔａｒｏ＠example.org", tel="０９０-１２３４-５６７８"); p.check("#was-verkaufen"); p.fill("#handwerk", "漆器"); p.wait_for_timeout(4100); p.click("#senden"); p.wait_for_selector("#ergebnis h2")
+    m = mails()[-1]; ok("Japanisch: Dank an 山田様, Mail auf Deutsch, Vollbreite wird umgewandelt", "山田様" in p.inner_text("#ergebnis") and m["subject"].endswith(": 太郎 山田") and "Sprache: Japanisch" in m["body"] and "Telefon: 090-1234-5678" in m["body"] and m["replyTo"] == "taro@example.org")
+    SEITEN = ["/", "/en/", "/ja/", "/datenschutz/", "/en/privacy/", "/ja/privacy/"]
+    for w in (320, 360, 375, 390, 430, 768, 940, 1280, 1920):
       p.set_viewport_size({"width": w, "height": 800})
       for s in SEITEN:
         p.goto(B + s); ueb = p.evaluate("[...document.querySelectorAll('main *:not(svg *),header *,footer *')].filter(e=>e.offsetParent&&!e.closest('.falle')&&!e.closest('svg')&&(e.getBoundingClientRect().right>innerWidth+1||e.scrollWidth>e.clientWidth+1&&getComputedStyle(e).display!='inline'&&e.clientWidth&&e.type!='checkbox')&&!e.matches('.einladung,.start')).map(e=>e.tagName+'.'+e.className+'#'+e.id).slice(0,4)")
         doc = p.evaluate("document.documentElement.scrollWidth>innerWidth")
         if ueb or doc: ok(f"Breite {w} {s}: {ueb} {doc}", False)
-    ok("sechs Breiten von 320 bis 1920 geprüft", True)
+    ok("neun Breiten von 320 bis 1920 geprüft", True)
     for s in SEITEN:
       p.goto(B + s)
       for h in p.eval_on_selector_all("a[href]", "a=>a.map(x=>x.href)"):

@@ -16,7 +16,7 @@ function doPost(e) {
     var p = (e && e.parameter) || {};
     if (p.firma2) return antwort(true); // für Menschen unsichtbares Feld, nur Spam-Programme füllen es aus
     if (!(Number(p.zeit) >= MIN_MS)) return antwort(false);
-    var vor = sauber(p.vorname, 80), nach = sauber(p.nachname, 80), mail = sauber(p.email, 120), tel = sauber(p.telefon, 40);
+    var vor = sauber(p.vorname, 80), nach = sauber(p.nachname, 80), mail = sauber(String(p.email || '').normalize('NFKC'), 120), tel = sauber(String(p.telefon || '').normalize('NFKC'), 40);
     var was = auswahl(p.was, WAS), wann = auswahl(p.wann, WANN), z = tel.replace(/\D/g, '').length;
     if (!vor || !nach || !was.length || z < 6 || z > 16) return antwort(false);
     if (!/^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]{2,}$/.test(mail)) return antwort(false);
@@ -24,7 +24,7 @@ function doPost(e) {
     var hw = sauber(p.handwerk, 600), web = sauber(p.web, 300);
     if (hw) zeilen.push('Handwerk/Kunst: ' + hw);
     if (web) zeilen.push('Website/Instagram: ' + web);
-    zeilen.push('Sprache: ' + (p.sprache === 'en' ? 'Englisch' : 'Deutsch'), '', 'Gesendet über join.craftkai.com. Auf „Antworten“ klicken genügt, die Mail geht direkt an die Person.');
+    zeilen.push('Sprache: ' + ({ en: 'Englisch', ja: 'Japanisch' }[p.sprache] || 'Deutsch'), '', 'Gesendet über join.craftkai.com. Auf „Antworten“ klicken genügt, die Mail geht direkt an die Person.');
     var speicher = CacheService.getScriptCache(), marke = 'j' + kurz(zeilen.join('|').toLowerCase());
     if (speicher.get(marke)) return antwort(true); // dieselbe Anfrage kam in den letzten 6 Stunden schon an
     if (!nochPlatz()) return antwort(false);

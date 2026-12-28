@@ -7,6 +7,8 @@
 @font-face{font-family:"Inter Tight";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-tight-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF}
 @font-face{font-family:"Logo JP";font-display:swap;src:url(fonts/noto-serif-jp-logo.woff2) format("woff2")}
 @font-face{font-family:"Noto Serif JP";font-display:swap;src:url(fonts/noto-serif-jp-auswahl.woff2) format("woff2");unicode-range:U+3001,U+3002,U+3042,U+3044,U+3046,U+304C,U+304F,U+3054,U+3056,U+3057,U+3058,U+3059,U+3064,U+3066,U+3067,U+3068,U+306F,U+307E,U+3081,U+308A,U+308B,U+3092,U+4EBA,U+4F1A,U+624B,U+63A2}
+@font-face{font-family:"JP Serif voll";font-display:swap;src:url(fonts/noto-serif-jp-voll.woff2) format("woff2")}
+@font-face{font-family:"JP Sans voll";font-display:swap;src:url(fonts/noto-sans-jp-voll.woff2) format("woff2")}
 
 /* Farben von craftkai.com */
 :root{color-scheme:light;--plaster:#dfd9cf;--porcelain:#f3eee5;--sumi:#1f1b18;--grau:#524f48;--stein:#b7aea2;--nacht:#2a2723;--ton:#a96f45;--rot:#8d4a3a;--rottief:#733a2d;--fehler:#9a2412;
@@ -14,7 +16,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;overflow-x:clip;color:var(--sumi);font:400 16px/1.7 var(--sans);letter-spacing:.005em;-webkit-font-smoothing:antialiased;font-optical-sizing:auto;background:var(--plaster) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.12  0 0 0 0 0.10  0 0 0 0 0.09  0 0 0 0.04 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
 h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.025em;margin:0}
-h2{font-size:30px;line-height:1.2}
+h2{font-size:26px;line-height:1.25}
 h3{font-size:24px;line-height:1.25}
 p{margin:0;text-wrap:pretty}
 a{color:inherit;text-underline-offset:3px}
@@ -23,10 +25,10 @@ a{color:inherit;text-underline-offset:3px}
 .sprung{position:absolute;left:-9999px}.sprung:focus{left:16px;top:8px;background:var(--porcelain);padding:10px 14px;z-index:9}
 
 /* Kopf wie craftkai.com */
-.kopf{display:flex;align-items:center;gap:24px;padding:20px var(--rand) 17px;border-bottom:1px solid var(--stein)}
-.logo{text-decoration:none;font:500 36px/40px var(--serif);letter-spacing:-.025em;margin-right:auto;white-space:nowrap}
+.kopf{display:flex;align-items:center;gap:24px;padding:15px var(--rand) 13px;border-bottom:1px solid var(--stein)}
+.logo{text-decoration:none;font:500 32px/36px var(--serif);letter-spacing:-.025em;margin-right:auto;white-space:nowrap}
 .logo small{display:block;font:400 9.6px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--grau);margin-bottom:6px}
-.logo i{font:normal 400 25.6px/1 "Logo JP",serif;color:var(--ton);margin-left:9px}
+.logo i{font:normal 400 23px/1 "Logo JP",serif;color:var(--ton);margin-left:9px}
 .menue{display:flex;gap:clamp(20px,3vw,41px);margin-right:auto}
 .menue a{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;text-decoration:none;color:var(--grau);padding:10px 0}.menue a:hover{color:var(--rot)}
 .sprache{display:flex;flex:none;gap:2px}
@@ -37,31 +39,32 @@ a{color:inherit;text-underline-offset:3px}
 .leiste span{font:italic 400 16px/1.5 var(--serif)}
 
 /* Einladung */
-.ein{display:grid;grid-template-columns:minmax(0,1fr) 340px;column-gap:clamp(40px,8vw,130px);align-items:end;padding:clamp(36px,5.5vw,76px) var(--rand) clamp(36px,4.5vw,60px)}
-.ein h1{font-size:clamp(38px,5.3vw,70px);line-height:1.06;max-width:13em;grid-column:1/-1;margin-bottom:clamp(22px,2.8vw,38px)}
-.ein .wort{max-width:58ch;font-size:18px;line-height:1.65;color:var(--grau);display:grid;gap:14px}
+.ein{display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:clamp(40px,8vw,130px);align-items:end;padding:clamp(32px,4.2vw,56px) var(--rand) clamp(32px,3.6vw,48px)}
+.ein h1{font-size:clamp(33px,4.2vw,54px);line-height:1.08;max-width:13em;grid-column:1/-1;margin-bottom:clamp(18px,2.2vw,28px)}
+.ein .wort{max-width:60ch;font-size:16.5px;line-height:1.62;color:var(--grau);display:grid;gap:14px}
+.zumformular{display:none!important}
 .orte{margin:0;padding:0}
 .orte div{padding:11px 0 12px;border-top:1px solid var(--stein)}
-.orte dt{font:400 24px/1.25 var(--serif);letter-spacing:-.015em}
+.orte dt{font:400 21px/1.25 var(--serif);letter-spacing:-.015em}
 .orte dd{margin:1px 0 0;color:var(--grau)}
 
 /* Vorstellung: ein Text zum Ausfüllen, rechts bis an den Bildschirmrand */
-.blatt{margin-left:var(--rand);background:var(--porcelain);padding:clamp(30px,4.6vw,66px) clamp(18px,5vw,76px) clamp(32px,4vw,56px)}
-.satz{font:400 clamp(24px,2.55vw,34px)/1.35 var(--serif);letter-spacing:-.018em;max-width:35em}
-.satz p{margin-bottom:.62em}
+.blatt{margin-left:var(--rand);background:var(--porcelain);padding:clamp(28px,3.6vw,50px) clamp(18px,4.4vw,64px) clamp(28px,3.4vw,46px)}
+.satz{font:400 clamp(21px,2.1vw,28px)/1.35 var(--serif);letter-spacing:-.018em;max-width:35em}
+.satz p{margin-bottom:.5em}
 .satz .gruss{margin-bottom:.5em}
 .l{display:inline-flex;flex-direction:column;vertical-align:baseline;max-width:100%;margin-bottom:.12em}
 .l input{font:italic 400 1em/1.34 var(--serif);font-variation-settings:'opsz' 17;font-variant-numeric:lining-nums;letter-spacing:-.015em;color:var(--rot);background:none;border:0;border-bottom:1.5px solid var(--sumi);border-radius:0;padding:0 .12em;width:100%;-webkit-appearance:none;appearance:none}
 .l input:focus{outline:0;border-bottom-color:var(--rot);box-shadow:0 2.5px 0 var(--rot)}
 .l input:-webkit-autofill{-webkit-text-fill-color:var(--rot);box-shadow:inset 0 0 0 99px var(--porcelain)}
-.l small,.fehltext{font:400 13.5px/1.45 var(--sans);letter-spacing:.005em;color:var(--grau);margin-top:5px}
+.l small,.fehltext{font:400 13px/1.45 var(--sans);letter-spacing:.005em;color:var(--grau);margin-top:5px}
 .fehltext,.l .fehltext{color:var(--fehler);font-weight:600}
 .l [aria-invalid=true]{border-bottom:2.5px solid var(--fehler)}
 .w-vorname{width:8.6em}.w-nachname{width:9.6em}.w-handwerk{width:18.5em}.w-email{width:11.4em}.w-telefon{width:9em}.w-web{width:14.5em}
 fieldset{border:0;margin:0 0 .62em;padding:0}
 legend{padding:.08em 0;float:left;margin-right:.36em}
 .k{display:inline-flex;align-items:baseline;gap:.34em;margin-right:.72em;padding:.08em 0;cursor:pointer;white-space:nowrap}
-.k input{position:relative;top:.09em;flex:none;-webkit-appearance:none;appearance:none;width:.74em;height:.74em;min-width:22px;min-height:22px;margin:0;border:1.5px solid var(--sumi);border-radius:0;background:#fbf8f2;cursor:pointer;font-size:1em}
+.k input{flex:none;position:relative;top:.09em;flex:none;-webkit-appearance:none;appearance:none;width:.74em;height:.74em;min-width:20px;min-height:20px;margin:0;border:1.5px solid var(--sumi);border-radius:0;background:#fbf8f2;cursor:pointer;font-size:1em}
 .k input::after{content:"";position:absolute;left:-.06em;bottom:.04em;width:1.12em;height:1.12em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath fill='%238d4a3a' d='M5.4 26.2c3.6 2.5 7 7.6 9.5 13.2C20.700 25.300 30.200 11.700 45.200 1.600c1.400-.8 2.400.4 1.300 1.500C34.500 14.500 25.300 29.500 19.400 46.700c-1 2.700-4.200 2.700-5.200.1C11.700 40 8.400 34 3.700 29.800c-2-1.900-.6-5 1.700-3.600z'/%3E%3C/svg%3E") center/contain no-repeat;clip-path:inset(-10% 100% -10% -10%)}
 .k input:checked::after{clip-path:inset(-10%);transition:clip-path .28s ease-out}
 .k:hover input{background:#fff}
@@ -69,10 +72,10 @@ legend{padding:.08em 0;float:left;margin-right:.36em}
 fieldset .fehltext{display:block}
 .falle{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .ab{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px clamp(28px,4vw,56px);align-items:start;margin-top:clamp(26px,3vw,40px)}
-.knopf{display:inline-block;min-height:54px;padding:15px 26px;border:0;border-radius:0;background:var(--rot);color:#fff;font:600 16px/24px var(--sans);letter-spacing:.005em;cursor:pointer}
+.knopf{display:inline-block;min-height:50px;padding:13px 24px;border:0;border-radius:0;background:var(--rot);color:#fff;font:600 15.5px/22px var(--sans);letter-spacing:.005em;cursor:pointer}
 .knopf:hover{background:var(--rottief)}.knopf:disabled{opacity:.65;cursor:default}
 .knopf.zart{background:none;color:inherit;border:1px solid var(--sumi);min-height:46px;padding:10px 18px}.knopf.zart:hover{background:var(--plaster)}
-.recht{font-size:14px;line-height:1.6;color:var(--grau);max-width:74ch;display:grid;gap:8px}
+.recht{font-size:13.5px;line-height:1.55;color:var(--grau);max-width:74ch;display:grid;gap:8px}
 #fehler{grid-column:1/-1;margin:0;font-size:15px}
 .ergebnis{display:grid;gap:14px;outline:none;max-width:680px;justify-items:start}
 .ergebnis h2{font-size:clamp(36px,4.6vw,58px);line-height:1.08}
@@ -82,9 +85,9 @@ form:not([hidden])+.ergebnis{margin-top:34px}
 .reihe{display:flex;flex-wrap:wrap;gap:10px}
 
 /* Danach und Studio */
-.rest{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(40px,8vw,130px);padding:clamp(48px,6.5vw,92px) var(--rand) clamp(56px,7.5vw,108px)}
+.rest{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px clamp(40px,8vw,130px);padding:clamp(38px,4.6vw,64px) var(--rand) clamp(44px,5.2vw,74px)}
 .rest h2{margin-bottom:12px}
-.rest p{max-width:56ch;color:var(--grau);font-size:17px}.rest p+p{margin-top:12px}
+.rest p{max-width:56ch;color:var(--grau);font-size:16px}.rest p+p{margin-top:12px}
 
 /* Fuß wie craftkai.com */
 .fuss{background:var(--nacht);color:var(--porcelain);padding:22px var(--rand);display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
@@ -97,29 +100,71 @@ form:not([hidden])+.ergebnis{margin-top:34px}
 .text p,.text ul{margin:0 0 12px;max-width:72ch;color:var(--grau)}.text ul{padding-left:20px}.text li{margin-bottom:6px}
 
 /* Japanisch, senkrecht gesetzt */
-[lang=ja]{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:400}
+[lang=ja]:not(html,.sprache a){font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:400}
 .ein,.blatt{position:relative}
-.senkrecht{position:absolute;top:clamp(36px,5.5vw,76px);right:var(--rand);writing-mode:vertical-rl;font-size:clamp(19px,2vw,26px);line-height:1.75;letter-spacing:.14em;max-width:none}
-.gruss-ja{position:absolute;top:clamp(30px,4.6vw,66px);right:clamp(18px,5vw,76px);display:flex;gap:20px;align-items:flex-start}
-.gruss-ja b{writing-mode:vertical-rl;font-size:clamp(38px,4.7vw,66px);line-height:1.25;letter-spacing:.06em;color:var(--ton)}
-.gruss-ja small{font:400 13.5px/1.5 var(--sans);color:var(--grau);width:122px;text-align:right;padding-top:6px}
+.senkrecht{position:absolute;top:clamp(32px,4.2vw,56px);right:var(--rand);writing-mode:vertical-rl;font-size:clamp(18px,1.7vw,22px);line-height:1.75;letter-spacing:.14em;max-width:none}
+.gruss-ja{position:absolute;top:clamp(28px,3.6vw,50px);right:clamp(18px,4.4vw,64px)}
+.gruss-ja b{display:block;writing-mode:vertical-rl;font-size:clamp(34px,3.9vw,54px);line-height:1.25;letter-spacing:.06em;color:var(--ton)}
 .wort [lang=ja]{color:#8a5631;font-size:1.1em}
 .ergebnis p[lang=ja]{font-size:22px;letter-spacing:.08em;color:#8a5631}
 
 @media(max-width:1060px){.menue{display:none}}
-@media(max-width:860px){.ein,.rest{grid-template-columns:minmax(0,1fr)}.ein{row-gap:30px}.ein h1{margin-bottom:-4px}.ab{grid-template-columns:minmax(0,1fr)}}
+/* Japanische Fassung */
+html:lang(ja){--serif:"Fraunces","JP Serif voll","Hiragino Mincho ProN","Yu Mincho",serif;--sans:"Inter Tight","JP Sans voll","Hiragino Sans","Yu Gothic",system-ui,sans-serif;line-break:strict}
+:lang(ja) body{line-height:1.85}
+:lang(ja) :is(h1,h2,h3,.satz,.orte dt){letter-spacing:.02em}
+:lang(ja) h1{line-height:1.35}:lang(ja) h1 span{display:inline-block}
+:lang(ja) .wort{line-height:1.95;font-size:15.5px;max-width:42em}:lang(ja) .rest p{font-size:15px;max-width:40em}
+:lang(ja) .satz{font-size:clamp(19px,1.8vw,24px);line-height:1.6}
+:lang(ja) .satz input[type]:not([type=checkbox]){font-style:normal}
+:lang(ja) .fehltext{font-weight:400}
+:lang(ja) .logo small,:lang(ja) .menue a,:lang(ja) .fuss a{letter-spacing:.16em}
+:lang(ja) .leiste b{letter-spacing:.12em}:lang(ja) .leiste span{font-style:normal;font-size:14.5px}
+:lang(ja) .w-vorname,:lang(ja) .w-nachname{width:9em}
+
 @media(max-width:860px){
- .senkrecht{position:static;writing-mode:horizontal-tb;font-size:18px;line-height:1.5;letter-spacing:.08em;grid-row:2;margin-top:-8px}
- .gruss-ja{position:static;flex-direction:column-reverse;gap:2px;margin-bottom:24px}.gruss-ja b{writing-mode:horizontal-tb;font-size:30px;line-height:1.3}.gruss-ja small{display:block;width:auto;text-align:left;padding:0}
+ .ein,.rest,.ab{grid-template-columns:minmax(0,1fr)}
+ .ein{row-gap:22px}.ein h1{margin:0}
+ .senkrecht{position:static;writing-mode:horizontal-tb;font-size:16px;line-height:1.5;letter-spacing:.08em;grid-row:2;margin-top:-10px}.senkrecht br{display:none}
+ .orte{display:grid;grid-template-columns:1fr 1.7fr;gap:18px}
+ .gruss-ja{position:static;margin-bottom:14px}.gruss-ja b{writing-mode:horizontal-tb;font-size:24px;line-height:1.3}
 }
+
+/* Smartphone: Sätze laufen als Zeilen, Lücken füllen den Rest der Breite */
 @media(max-width:620px){
- .logo{font-size:31px;line-height:36px}.logo small{letter-spacing:.14em}
- .leiste{align-items:flex-start}.leiste b{line-height:24px;padding-right:12px;letter-spacing:.2em}
- .ein .wort{font-size:17px}
- .blatt{margin-left:0;padding-inline:var(--rand)}
- .l{display:flex;width:100%!important;margin:.1em 0 .5em}
- legend{float:none;margin-bottom:.15em}.k{margin-right:.6em;padding:.16em 0;white-space:normal}.satz br{display:none}
+ body{font-size:15.5px;line-height:1.6}
+ .kopf{padding-block:10px;gap:10px}
+ .logo{font-size:26px;line-height:29px}.logo small{font-size:9px;letter-spacing:.12em;margin-bottom:4px}.logo i{font-size:20px;margin-left:6px}
+ .sprache{gap:0}.sprache a{min-width:44px}
+ .leiste{padding-block:7px}.leiste b{display:none}.leiste span{font-size:14px;line-height:1.45}
+ .ein{padding-block:26px 28px;row-gap:18px}
+ .ein h1{font-size:clamp(28px,8.3vw,34px)}
+ .ein .wort{font-size:15.5px;line-height:1.58;gap:10px}
+ .zumformular{display:block!important;text-align:center;text-decoration:none;min-height:46px;padding:11px 20px;grid-row:3}
+ .orte div{padding:9px 0 0}.orte dt{font-size:18px}.orte dd{font-size:14px;line-height:1.45}
+ .blatt{margin-left:0;padding:24px var(--rand) 28px}
+ .satz{font-size:20px;line-height:1.4}
+ .satz p{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 9px;margin-bottom:10px}
+ .satz .l{display:flex;flex:1 1 168px;width:auto;margin:0}
+ .satz .l input{padding:7px 2px 3px;min-height:42px}
+ .l small{margin-top:3px;font-size:12.5px}
+ fieldset{margin:14px 0 12px}
+ legend{float:none;margin:0 0 4px;padding:0}
+ .k{margin:0 18px 0 0;padding:8px 0;white-space:normal;gap:9px;line-height:1.3}
+ .k input{width:22px;height:22px;top:3px}
+ .ab{margin-top:20px;gap:18px}
  .knopf{width:100%}.knopf.zart{width:auto}
+ .recht{font-size:13px;gap:7px}
+ .ergebnis h2{font-size:32px}.ergebnis p{font-size:16px}
+ .rest{padding-block:32px 38px;gap:26px}.rest p{font-size:15.5px}h2{font-size:23px}
+ .fuss{padding-block:14px;gap:0 22px}.fuss b{width:100%;margin:0}.fuss a{font-size:11px}
+ .text{padding-block:28px 48px}
+ :lang(ja) .ein .wort,:lang(ja) .rest p{font-size:15px;line-height:1.85}
+ :lang(ja) .ein h1{font-size:clamp(26px,7.6vw,31px)}
+ :lang(ja) .satz{font-size:18px}
+ :lang(ja) .zumformular{grid-row:2}
+ :lang(ja) .satz .w-vorname,:lang(ja) .satz .w-nachname{flex-basis:96px}
+ :lang(ja) .leiste span{font-size:13px}
 }
-@media(max-width:360px){.kopf{gap:10px}.logo{font-size:28px}.logo small{letter-spacing:.06em;font-size:9.2px}.sprache{gap:0}}
+@media(max-width:360px){.logo{font-size:23px}.logo small{letter-spacing:.02em;font-size:8.5px}.logo i{font-size:18px}.sprache a{min-width:40px}.kopf{gap:6px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
