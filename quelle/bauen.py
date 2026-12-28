@@ -19,7 +19,7 @@ T = {
   leisteB="Events 2027", leiste="Handwerk und Kunst in Berlin & Hamburg",
   h1="Wir suchen Leute, die mit den Händen arbeiten.",
   wort=["2027 machen wir wieder Events, auf denen Handwerk und Kunst gezeigt, verkauft und ausprobiert werden. Beim ersten, im Oktober 2026 in Berlin, waren 26 Aussteller dabei und rund 3.500 Leute kamen vorbei.",
-        "Wer mitmacht, wählen wir selbst aus, damit die Mischung stimmt und sich der Tag für alle lohnt. Eine Mappe oder eine eigene Website brauchst Du nicht. Schreib uns einfach, wer Du bist."],
+        "Wir möchten eine gute Mischung zusammenbringen, damit sich der Tag für alle lohnt: für Dich, für Deine Nachbarn am Stand nebenan und für die Besucher. Eine Mappe oder eine eigene Website brauchst Du nicht. Erzähl uns einfach, wer Du bist und was Du machst."],
   orte=[("Mai","Berlin, Schwerpunkt Holz"),("Oktober und November","Berlin und Hamburg")],
   satz="""<p class="gruss">Hallo Craftkai,</p>
 <p>ich heiße {vorname} {nachname}<br> und mache {handwerk}.</p>
@@ -50,7 +50,7 @@ T = {
   leisteB="Events 2027", leiste="Craft and art in Berlin & Hamburg",
   h1="We are looking for people who work with their hands.",
   wort=["In 2027 we are holding more events where craft and art are shown, sold and tried out. At the first one, in Berlin in October 2026, there were 26 exhibitors and around 3,500 people came by.",
-        "We choose who takes part ourselves, so that the mix is right and the day is worthwhile for everyone. You do not need a portfolio or your own website. Just tell us who you are."],
+        "We want to bring together a good mix, so that the day is worthwhile for everyone: for you, for your neighbours at the next stand and for the visitors. You do not need a portfolio or your own website. Just tell us who you are and what you make."],
   orte=[("May","Berlin, with a focus on wood"),("October and November","Berlin and Hamburg")],
   satz="""<p class="gruss">Hello Craftkai,</p>
 <p>my name is {vorname} {nachname}<br> and I make {handwerk}.</p>
