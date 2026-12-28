@@ -4,7 +4,7 @@
  * Bitte im Google-Workspace-Konto anlegen (igamilab.com), nicht im privaten Gmail: nur dort gilt der Vertrag zur Auftragsverarbeitung.
  * Das Skript darf nur E-Mails senden. Es liest kein Postfach und speichert keine Angaben.
  */
-var EMPFAENGER = 'support@craftkai.com';
+var EMPFAENGER = 'join@craftkai.com';
 var BETREFF = 'Workshop Producer Interessent';
 var MAX_PRO_TAG = 80;
 var MIN_MS = 4000; // so schnell füllt kein Mensch das Formular aus
@@ -57,4 +57,4 @@ function nochPlatz() {
 function antwort(ok) { return ContentService.createTextOutput(JSON.stringify({ ok: ok })).setMimeType(ContentService.MimeType.JSON); }
 
 /** Einmal von Hand starten: Google fragt nach der Erlaubnis zum Senden, danach kommt eine Testmail an. */
-function testmail() { doPost({ parameter: { vorname: 'Test', nachname: 'Testmail', email: 'support@craftkai.com', telefon: '030 000000', was: 'ausstellen,verkaufen', wann: 'mai', sprache: 'de', zeit: '9999' } }); }
+function testmail() { doPost({ parameter: { vorname: 'Test', nachname: 'Testmail', email: 'join@craftkai.com', telefon: '030 000000', was: 'ausstellen,verkaufen', wann: 'mai', sprache: 'de', zeit: '9999' } }); }

@@ -34,7 +34,7 @@ T = {
   senden="Vorstellung abschicken",
   unver="Das ist unverbindlich und kostet nichts. Die Konditionen für die Events besprechen wir vorher mit Dir.",
   b2b="Diese Seite richtet sich an Betriebe, Selbstständige und freiberuflich Tätige, auch im Nebenerwerb (§ 14 BGB).",
-  ds="Craftkai nutzt Deine Angaben nur, um Dich zu Deiner Anfrage per E-Mail oder Telefon zu kontaktieren und die Events zu planen (Art. 6 Abs. 1 lit. b und f DSGVO). Der Nutzung kannst Du jederzeit widersprechen: support@craftkai.com. Alles Weitere steht in den",
+  ds="Craftkai nutzt Deine Angaben nur, um Dich zu Deiner Anfrage per E-Mail oder Telefon zu kontaktieren und die Events zu planen (Art. 6 Abs. 1 lit. b und f DSGVO). Der Nutzung kannst Du jederzeit widersprechen: join@craftkai.com. Alles Weitere steht in den",
   dsl="Datenschutzhinweisen für Geschäftskontakte",
   rest=[("Was danach passiert",["Wir lesen jede Vorstellung selbst und melden uns per E-Mail oder Telefon. Dann reden wir darüber, was Du mitbringst, welches Event passt und was Du dafür brauchst.","Die genauen Tage und Orte sagen wir Dir, sobald sie feststehen."]),
         ("Unser Studio in Berlin",["Zwischen den Events kannst Du unser Studio nutzen, zum Beispiel für einen eigenen Workshop. Hast Du etwas, das wir zusammen vermarkten können, dann schreib es dazu."])],
@@ -70,7 +70,7 @@ T = {
   senden="Send introduction",
   unver="This is free and not binding. We will go through the terms for the events with you beforehand.",
   b2b="This page is for businesses, the self-employed and freelancers, including those working part-time (section 14 of the German Civil Code).",
-  ds="Craftkai uses your details only to contact you about your enquiry by email or phone and to plan the events (Art. 6(1)(b) and (f) GDPR). You can object at any time: support@craftkai.com. Everything else is in our",
+  ds="Craftkai uses your details only to contact you about your enquiry by email or phone and to plan the events (Art. 6(1)(b) and (f) GDPR). You can object at any time: join@craftkai.com. Everything else is in our",
   dsl="privacy notice for business contacts",
   rest=[("What happens next",["We read every introduction ourselves and get in touch by email or phone. Then we talk about what you would bring, which event suits you and what you need for it.","We will tell you the exact dates and venues as soon as they are fixed."]),
         ("Our studio in Berlin",["Between events you can use our studio, for example for a workshop of your own. If you have something we could market together, mention it in your introduction."])],
@@ -105,7 +105,7 @@ T = {
   senden="自己紹介を送る",
   unver="自己紹介の送信に費用はかからず、参加のお約束になるものでもありません。イベントの参加条件については、事前に個別にお話しします。",
   b2b="このページは、事業者、個人事業主、フリーランスの方（副業を含む）を対象としています（ドイツ民法第14条）。",
-  ds="いただいた情報は、お問い合わせに関するメールまたは電話でのご連絡と、イベントの企画のためにのみ使用します（GDPR第6条1項b・f）。情報の利用に異議がある場合は、いつでも support@craftkai.com までお申し出ください。詳しくは", dsn="をご覧ください。",
+  ds="いただいた情報は、お問い合わせに関するメールまたは電話でのご連絡と、イベントの企画のためにのみ使用します（GDPR第6条1項b・f）。情報の利用に異議がある場合は、いつでも join@craftkai.com までお申し出ください。詳しくは", dsn="をご覧ください。",
   dsl="個人情報の取り扱いについて（事業者の方へ）",
   rest=[("お送りいただいたあとは",["お送りいただいた内容は、私たちが一通ずつ拝見し、メールまたは電話でご連絡します。そのうえで、どんな作品や内容で参加していただくか、どのイベントがよいか、何が必要かを、ご相談させてください。","詳しい日程と会場は、決まり次第お知らせします。"]),
         ("ベルリンのスタジオ",["イベント開催期間以外にも、ワークショップやその他の活動の場として、私たちのスタジオをご利用いただけます。","また、作品や製品の販売、情報発信など、継続的な連携や協業の可能性についても、ご提案がございましたら、併せてお聞かせください。"])],
@@ -120,7 +120,7 @@ RECHT = {
 "de": ("Datenschutzhinweise für Geschäftskontakte", "Stand: 28. Dezember 2026", """
 <p>Diese Hinweise gelten für join.craftkai.com. Die Seite richtet sich an Betriebe, Selbstständige und freiberuflich Tätige (Unternehmer nach § 14 BGB). Auch im geschäftlichen Kontakt sind Dein Name, Deine E-Mail-Adresse und Deine Telefonnummer personenbezogene Daten. Deshalb informieren wir Dich hier nach Art. 13 DSGVO.</p>
 <h2>1. Wer verantwortlich ist</h2>
-<p>Tomoko Engelbart-Igami, IgamiLab<br>Chausseestraße 41b, 10115 Berlin, Deutschland<br>E-Mail: support@craftkai.com<br>Telefon: 030 3435-9582</p>
+<p>Tomoko Engelbart-Igami, IgamiLab<br>Chausseestraße 41b, 10115 Berlin, Deutschland<br>E-Mail: join@craftkai.com<br>Telefon: 030 3435-9582</p>
 <p>Ein Datenschutzbeauftragter ist nicht benannt, weil wir dazu nicht verpflichtet sind.</p>
 <h2>2. Dein Formular</h2>
 <p>Wir verarbeiten, was Du einträgst: Vorname, Nachname, E-Mail-Adresse, Telefonnummer und was Du bei uns machen möchtest. Wenn Du es angibst, auch die gewünschten Events, Dein Handwerk oder Deine Kunst und Deine Website oder Dein Instagram-Profil. Dazu kommen die gewählte Sprache und zum Schutz vor Spam die Zeit, die das Ausfüllen gedauert hat.</p>
@@ -133,7 +133,7 @@ RECHT = {
 <h2>4. Wer die Daten erhält</h2>
 <ul>
 <li><b>Google Ireland Limited, Dublin:</b> Das Formular wird über Google Apps Script in unserem Google-Workspace-Konto als E-Mail an uns gesendet. Google verarbeitet die Angaben in unserem Auftrag (Art. 28 DSGVO). Beim Absenden erhält Google technisch bedingt auch Deine IP-Adresse.</li>
-<li><b>INWX GmbH &amp; Co. KG, Berlin:</b> Dort liegt unser Postfach support@craftkai.com. Auch INWX verarbeitet die Daten in unserem Auftrag.</li>
+<li><b>INWX GmbH &amp; Co. KG, Berlin:</b> Dort liegt unser Postfach join@craftkai.com. Auch INWX verarbeitet die Daten in unserem Auftrag.</li>
 <li><b>GitHub, Inc., San Francisco, USA:</b> GitHub liefert diese Seite aus (GitHub Pages) und speichert dabei aus Sicherheitsgründen die IP-Adresse der Besucher. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und zuverlässigen Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Deine Formularangaben gehen nicht an GitHub.</li>
 </ul>
 <p>Innerhalb von Craftkai sehen nur die Personen Deine Angaben, die Events und Studio betreuen.</p>
@@ -146,13 +146,13 @@ RECHT = {
 <h2>8. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20).</p>
 <p><b>Widerspruchsrecht (Art. 21 DSGVO): Soweit wir Deine Daten auf Grundlage berechtigter Interessen verarbeiten, kannst Du dem aus Gründen, die sich aus Deiner besonderen Situation ergeben, jederzeit widersprechen. Der Nutzung für Direktwerbung kannst Du jederzeit ohne Angabe von Gründen widersprechen.</b></p>
-<p>Eine kurze Nachricht an support@craftkai.com genügt. Du kannst Dich außerdem bei einer Aufsichtsbehörde beschweren. Für uns zuständig ist die Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59-61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de">www.datenschutz-berlin.de</a>.</p>
+<p>Eine kurze Nachricht an join@craftkai.com genügt. Du kannst Dich außerdem bei einer Aufsichtsbehörde beschweren. Für uns zuständig ist die Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59-61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de">www.datenschutz-berlin.de</a>.</p>
 <p>Eine automatisierte Entscheidung im Sinne von Art. 22 DSGVO findet nicht statt. Über die Teilnahme an den Events entscheiden Menschen.</p>
 <p>Für die Website craftkai.com gilt deren eigene <a href="https://craftkai.com/datenschutz">Datenschutzerklärung</a>.</p>"""),
 "en": ("Privacy notice for business contacts", "As of 28 December 2026. If the two versions differ, the German version applies.", """
 <p>This notice applies to join.craftkai.com. The page is for businesses, the self-employed and freelancers (entrepreneurs under section 14 of the German Civil Code). Your name, email address and phone number are personal data in a business context too, so we are informing you here under Art. 13 GDPR.</p>
 <h2>1. Who is responsible</h2>
-<p>Tomoko Engelbart-Igami, IgamiLab<br>Chausseestraße 41b, 10115 Berlin, Germany<br>Email: support@craftkai.com<br>Phone: +49 30 3435-9582</p>
+<p>Tomoko Engelbart-Igami, IgamiLab<br>Chausseestraße 41b, 10115 Berlin, Germany<br>Email: join@craftkai.com<br>Phone: +49 30 3435-9582</p>
 <p>We have not appointed a data protection officer because we are not required to.</p>
 <h2>2. Your form</h2>
 <p>We process what you enter: first name, last name, email address, phone number and what you would like to do with us. If you provide it, we also process the events you chose, your craft or art, and your website or Instagram profile. We also receive the language you selected and, to protect against spam, the time it took to fill in the form.</p>
@@ -165,7 +165,7 @@ RECHT = {
 <h2>4. Who receives the data</h2>
 <ul>
 <li><b>Google Ireland Limited, Dublin:</b> The form is sent to us as an email through Google Apps Script in our Google Workspace account. Google processes the details on our behalf (Art. 28 GDPR). For technical reasons, Google also receives your IP address when you send the form.</li>
-<li><b>INWX GmbH &amp; Co. KG, Berlin:</b> Our mailbox support@craftkai.com is hosted there. INWX also processes the data on our behalf.</li>
+<li><b>INWX GmbH &amp; Co. KG, Berlin:</b> Our mailbox join@craftkai.com is hosted there. INWX also processes the data on our behalf.</li>
 <li><b>GitHub, Inc., San Francisco, USA:</b> GitHub delivers this page (GitHub Pages) and stores visitors' IP addresses for security reasons. The legal basis is our legitimate interest in running the page securely and reliably (Art. 6(1)(f) GDPR). What you enter in the form does not go to GitHub.</li>
 </ul>
 <p>Within Craftkai, only the people who look after the events and the studio see your details.</p>
@@ -178,13 +178,13 @@ RECHT = {
 <h2>8. Your rights</h2>
 <p>You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20).</p>
 <p><b>Right to object (Art. 21 GDPR): where we process your data on the basis of legitimate interests, you can object at any time on grounds relating to your particular situation. You can object to use for direct marketing at any time without giving reasons.</b></p>
-<p>A short message to support@craftkai.com is enough. You can also complain to a supervisory authority. The one responsible for us is the Berlin Commissioner for Data Protection and Freedom of Information, Alt-Moabit 59-61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de">www.datenschutz-berlin.de</a>.</p>
+<p>A short message to join@craftkai.com is enough. You can also complain to a supervisory authority. The one responsible for us is the Berlin Commissioner for Data Protection and Freedom of Information, Alt-Moabit 59-61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de">www.datenschutz-berlin.de</a>.</p>
 <p>There is no automated decision-making within the meaning of Art. 22 GDPR. People decide who takes part in the events.</p>
 <p>The website craftkai.com has its own <a href="https://craftkai.com/datenschutz">privacy policy</a>.</p>"""),
 "ja": ("個人情報の取り扱いについて（事業者の方へ）", "2026年12月28日現在。ドイツ語版と内容が異なる場合は、ドイツ語版が優先します。", """
 <p>このご案内は join.craftkai.com に適用されます。このページは、事業者、個人事業主、フリーランスの方（ドイツ民法第14条の事業者）を対象としています。仕事上のやり取りであっても、お名前、メールアドレス、電話番号は個人データにあたります。そのため、GDPR（EU一般データ保護規則）第13条に基づいてご説明します。</p>
 <h2>1. 個人データの管理者</h2>
-<p>Tomoko Engelbart-Igami, IgamiLab<br>Chausseestraße 41b, 10115 Berlin, Germany<br>メール：support@craftkai.com<br>電話：+49 30 3435-9582</p>
+<p>Tomoko Engelbart-Igami, IgamiLab<br>Chausseestraße 41b, 10115 Berlin, Germany<br>メール：join@craftkai.com<br>電話：+49 30 3435-9582</p>
 <p>法律上の義務がないため、データ保護オフィサー（DPO）は選任していません。</p>
 <h2>2. フォームで扱う情報</h2>
 <p>ご入力いただいた姓、名、メールアドレス、電話番号、希望する参加内容を扱います。ご記入があれば、希望するイベント、つくっているもの、ウェブサイトやInstagramも扱います。このほか、選択された言語と、入力にかかった時間（迷惑送信を防ぐため）も受け取ります。</p>
@@ -197,7 +197,7 @@ RECHT = {
 <h2>4. 情報を受け取る相手</h2>
 <ul>
 <li><b>Google Ireland Limited（ダブリン）：</b>フォームの内容は、私たちのGoogle WorkspaceアカウントのGoogle Apps Scriptを通じて、メールで届きます。Googleは私たちの委託を受けて情報を処理します（GDPR第28条）。送信時には、技術上の理由からIPアドレスもGoogleに伝わります。</li>
-<li><b>INWX GmbH &amp; Co. KG（ベルリン）：</b>support@craftkai.com のメールボックスを管理しています。INWXも、私たちの委託を受けて情報を処理します。</li>
+<li><b>INWX GmbH &amp; Co. KG（ベルリン）：</b>join@craftkai.com のメールボックスを管理しています。INWXも、私たちの委託を受けて情報を処理します。</li>
 <li><b>GitHub, Inc.（米国サンフランシスコ）：</b>このページを配信しており（GitHub Pages）、安全のために訪問者のIPアドレスを保存します。法的根拠は、ページを安全かつ安定して運営するという私たちの正当な利益です（GDPR第6条1項f）。フォームの内容がGitHubに送られることはありません。</li>
 </ul>
 <p>Craftkaiの中では、イベントとスタジオの担当者だけが内容を見ます。</p>
@@ -210,7 +210,7 @@ RECHT = {
 <h2>8. ご本人の権利</h2>
 <p>開示（GDPR第15条）、訂正（第16条）、消去（第17条）、処理の制限（第18条）、データポータビリティ（第20条）を求める権利があります。</p>
 <p><b>異議を申し立てる権利（GDPR第21条）：正当な利益に基づくデータの処理に対しては、ご自身の特別な状況に関する理由により、いつでも異議を申し立てることができます。ダイレクトマーケティングのための利用に対しては、理由を示すことなく、いつでも異議を申し立てることができます。</b></p>
-<p>support@craftkai.com まで簡単なメールをお送りいただくだけで結構です。監督機関に苦情を申し立てることもできます。管轄の監督機関は次のとおりです。Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59-61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de">www.datenschutz-berlin.de</a></p>
+<p>join@craftkai.com まで簡単なメールをお送りいただくだけで結構です。監督機関に苦情を申し立てることもできます。管轄の監督機関は次のとおりです。Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59-61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de">www.datenschutz-berlin.de</a></p>
 <p>GDPR第22条にいう、自動化された意思決定は行いません。イベントへの参加については、人が判断します。</p>
 <p>craftkai.com のウェブサイトには、別の<a href="https://craftkai.com/datenschutz">プライバシーポリシー</a>があります。</p>"""),
 }
@@ -269,7 +269,7 @@ for l, t in T.items():
 <div class="recht"><p>{t["unver"]}</p><p>{t["ds"]}{"" if l == "ja" else " "}<a href="{ds}">{t["dsl"]}</a>{t.get("dsn", ".")}</p><p>{t["b2b"]}</p></div></div>
 </form>
 <div class="ergebnis" id="ergebnis" tabindex="-1" aria-live="polite" hidden></div>
-<noscript><p class="fehltext">{t["nojs"]} support@craftkai.com</p></noscript>
+<noscript><p class="fehltext">{t["nojs"]} join@craftkai.com</p></noscript>
 </section>
 <div class="rest">{"".join(f"<section><h2>{h}</h2>{abs_(p)}</section>" for h, p in t["rest"])}</div>
 </main>'''

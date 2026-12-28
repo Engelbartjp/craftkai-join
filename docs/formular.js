@@ -2,7 +2,7 @@
   "use strict";
   var f = document.getElementById("f"); if (!f) return;
   var T = JSON.parse(document.getElementById("texte").textContent);
-  var ZIEL = f.dataset.ziel, AN = "support@craftkai.com", start = Date.now();
+  var ZIEL = f.dataset.ziel, AN = "join@craftkai.com", start = Date.now();
   var $ = function (id) { return document.getElementById(id); };
   var erg = $("ergebnis"), knopf = $("senden"), fehl = $("fehler");
   var TEXTE = ["vorname", "nachname", "email", "telefon", "handwerk", "web"];

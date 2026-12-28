@@ -1,6 +1,6 @@
 # join.craftkai.com
 
-Seite für Handwerk und Kunst zu den Craftkai-Events 2027, Deutsch und Englisch, mit Formular an support@craftkai.com.
+Seite für Handwerk und Kunst zu den Craftkai-Events 2027, Deutsch und Englisch, mit Formular an join@craftkai.com.
 
 | Pfad | Inhalt |
 |---|---|
