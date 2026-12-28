@@ -50,8 +50,12 @@ T = {
   nav=[("Home","/"),("Articles","/articles"),("Workshops","/workshops"),("Products","/products"),("Services","/services")],
   leisteB="Events 2027", leiste="Craft from Japan and Europe in Berlin, Frankfurt & Hamburg",
   h1="We are looking for people who work with their hands.",
-  wort=["In 2027 we are holding more events where craft and art from Japan and Europe are shown, sold and tried out. At the first one, in Berlin in October 2026, there were 26 exhibitors and around 3,500 people came by. Seven makers travelled from Japan for it.",
-        "The <span lang=\"ja\">会</span> in Craftkai is read kai and stands for coming together. We want to bring together a good mix, so that the day is worthwhile for everyone: for you, for your neighbours at the next stand and for the visitors. You do not need a portfolio or your own website. Just tell us who you are and what you make."],
+  wort=["In 2027, Craftkai will once again provide an opportunity to discover, purchase and experience craftsmanship and art from Japan and Europe.",
+        "Our inaugural edition, held in Berlin in October 2026, welcomed artisans from Japan and received very positive feedback from our visitors.",
+        "The word “kai” in Craftkai comes from the Japanese character <span lang=\"ja\">会</span>, meaning a gathering of people.",
+        "By bringing together practitioners from different disciplines and across borders, we aim to create a platform for sharing skills, knowledge and culture, fostering meaningful exchange for both exhibitors and visitors.",
+        "A portfolio or website is not a prerequisite for applying. We would be delighted to learn more about your approach to craftsmanship, your creative practice and your work.",
+        "We look forward to welcoming new participants and building new connections."],
   orte=[("May","Berlin, with a focus on wood"),("August","Frankfurt"),("October / November","Berlin and Hamburg")],
   satz="""<p class="gruss">Hello Craftkai,</p>
 <p>my name is {vorname} {nachname}</p>
@@ -82,8 +86,12 @@ T = {
   nav=[("ホーム","/"),("記事","/articles"),("ワークショップ","/workshops"),("商品","/products"),("サービス","/services")],
   leisteB="2027年イベント", leiste="日本とヨーロッパの手しごとを、ベルリン・フランクフルト・ハンブルクで",
   h1="<span>2027年のイベントで、</span><span>ご一緒しませんか。</span>",
-  wort=["2027年も、日本とヨーロッパの工芸やアートを見て、買って、体験できるイベントを開きます。2026年10月にベルリンで開いた第1回には、26組の出展者が集まり、約3,500人の方にお越しいただきました。日本からも、7人の職人の方が来てくださいました。",
-        "Craftkaiの「kai」は、人が集まる「会」のことです。いろいろな分野の方が集まり、出展する方にも、お隣のブースの方にも、見に来てくださる方にも、よい一日だったと思っていただけるイベントにしたいと考えています。作品集やウェブサイトがなくても大丈夫です。どのような方で、どんなものをつくっていらっしゃるのか、お気軽にお聞かせください。"],
+  wort=["2027年も、日本とヨーロッパの工芸やアートを「見る・購入する・体験する」機会として、Craftkaiを開催いたします。",
+        "2026年10月にベルリンで開催した第1回では、日本からも職人の方々にご参加いただき、多くの来場者の皆様からご好評をいただきました。",
+        "Craftkaiの「kai」は、人々が集う「会」を意味しています。",
+        "分野や国境を越え、ものづくりに携わる方々が集い、技術や知識、文化を共有する場として、出展者と来場者の双方にとって実りある交流の機会となることを目指しております。",
+        "ご応募にあたり、作品集やウェブサイトの有無は問いません。皆様のものづくりに対する思いや、日頃の活動、作品について、ぜひお聞かせください。",
+        "皆様との新たな出会いを楽しみにしております。"],
   orte=[("5月","ベルリン（木工中心）"),("8月","フランクフルト"),("10月／11月","ベルリン、ハンブルク")],
   satz="""<p>名前は {nachname} {vorname} です。</p>
 <p>{handwerk} を手がけています。</p>
