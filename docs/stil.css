@@ -118,6 +118,7 @@ html:lang(ja){--serif:"Fraunces","JP Serif voll","Hiragino Mincho ProN","Yu Minc
 :lang(ja) .satz{font-size:clamp(19px,1.8vw,24px);line-height:1.6}
 :lang(ja) .satz input[type]:not([type=checkbox]){font-style:normal}
 :lang(ja) .fehltext{font-weight:400}
+:lang(ja) .ergebnis h2{font-size:clamp(24px,3vw,36px);line-height:1.4;word-break:keep-all;overflow-wrap:anywhere}
 :lang(ja) .logo small,:lang(ja) .menue a,:lang(ja) .fuss a{letter-spacing:.16em}
 :lang(ja) .leiste b{letter-spacing:.12em}:lang(ja) .leiste span{font-style:normal;font-size:14.5px}
 :lang(ja) .w-vorname,:lang(ja) .w-nachname{width:9em}
@@ -162,6 +163,7 @@ html:lang(ja){--serif:"Fraunces","JP Serif voll","Hiragino Mincho ProN","Yu Minc
  :lang(ja) .ein .wort,:lang(ja) .rest p{font-size:15px;line-height:1.85}
  :lang(ja) .ein h1{font-size:clamp(26px,7.6vw,31px)}
  :lang(ja) .satz{font-size:18px}
+ :lang(ja) .ergebnis h2{font-size:24px}
  :lang(ja) .zumformular{grid-row:2}
  :lang(ja) .satz .w-vorname,:lang(ja) .satz .w-nachname{flex-basis:96px}
  :lang(ja) .leiste span{font-size:13px}
